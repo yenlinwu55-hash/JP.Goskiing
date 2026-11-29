@@ -538,8 +538,50 @@
 
     .summary-card { background: #e0f2fe; border-radius: 12px; padding: 12px; margin-top: 12px; }
     .summary-title { font-size: 0.76rem; font-weight: 800; color: var(--primary-dark); margin-bottom: 6px; }
-    .summary-row { display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 4px; }
-    .summary-row.total { border-top: 1px dashed #7dd3fc; padding-top: 6px; margin-top: 6px; font-weight: 800; color: var(--primary-dark); }
+    .summary-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; margin-bottom: 5px; }
+    .summary-row.total { border-top: 1px dashed #7dd3fc; padding-top: 7px; margin-top: 6px; font-weight: 800; color: var(--primary-dark); }
+    .rate-box {
+      background: rgba(255, 255, 255, 0.75);
+      border-radius: 10px;
+      padding: 8px 10px;
+      margin-top: 8px;
+      border: 1px solid #7dd3fc;
+    }
+    .rate-input-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+    }
+    .rate-input {
+      width: 92px;
+      padding: 4px 8px;
+      border-radius: 8px;
+      border: 1.5px solid var(--primary);
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-align: right;
+      color: var(--text-main);
+      background: #fff;
+    }
+    .merged-settle {
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #b91c1c;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 8px;
+      padding: 6px 8px;
+      text-align: center;
+    }
+    .merged-settle.balanced {
+      color: #047857;
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+    }
 
     /* 底部天氣預報 */
     .weather-bottom-card {
@@ -979,7 +1021,7 @@
       </div>
     </section>
 
-    <!-- 7. 花費紀錄 (Billing - Google 試算表同步) -->
+    <!-- 7. 花費紀錄 (Billing - Google 試算表同步 ＋ 匯率合併台幣總結算) -->
     <section id="tab-billing" class="tab-content">
       <div class="card">
         <div class="card-badge">SPLIT BILL · 4:3 RATIO · GOOGLE SHEETS</div>
@@ -1016,9 +1058,18 @@
 
         <div class="summary-card">
           <div class="summary-title">📊 費用總結與最終代墊找補 (李4 : 林3)</div>
-          <div class="summary-row"><span>李家代墊總額:</span><span id="li-pay">NT$ 0 ｜ ¥0</span></div>
-          <div class="summary-row"><span>林家代墊總額:</span><span id="lin-pay">NT$ 0 ｜ ¥0</span></div>
-          <div class="summary-row total"><span>應找補結算結果:</span><span id="settlement">無欠款</span></div>
+          <div class="summary-row"><span>李家代墊總額 (4/7):</span><span id="li-pay">NT$ 0 ｜ ¥0</span></div>
+          <div class="summary-row"><span>林家代墊總額 (3/7):</span><span id="lin-pay">NT$ 0 ｜ ¥0</span></div>
+          <div class="summary-row total"><span>分幣別應找補:</span><span id="settlement">無欠款</span></div>
+          
+          <!-- 匯率合併換算成單一台幣總結算 -->
+          <div class="rate-box">
+            <div class="rate-input-row">
+              <label for="jpy-rate-input">💱 結算匯率 (1 日圓 ＝ 台幣)</label>
+              <input type="number" id="jpy-rate-input" class="rate-input" step="0.0001" min="0" value="0.215" oninput="onRateChange()">
+            </div>
+            <div class="merged-settle balanced" id="merged-settlement">💱 合併為台幣一次找補：無欠款 / 款項平衡</div>
+          </div>
         </div>
       </div>
     </section>
@@ -1788,7 +1839,7 @@
     }
 
     // ==========================================
-    // Google 試算表雙向同步模組（花費紀錄 ＋ 每日備忘錄，純文字與網址）
+    // Google 試算表雙向同步模組（花費紀錄 ＋ 每日備忘錄 ＋ 匯率合併結算）
     // ==========================================
     function getDefaultBills() {
       return [
@@ -1821,7 +1872,6 @@
         const data = await res.json();
         if (data.error) throw new Error(data.error);
 
-        // 若試算表 bills 分頁尚為空，自動把 5 筆預設住宿寫入試算表
         if (Array.isArray(data.bills) && data.bills.length === 0) {
           const defaults = getDefaultBills();
           for (const item of defaults) {
@@ -1951,6 +2001,12 @@
       document.getElementById('pay-opt-lin').classList.toggle('active', payee === 'lin');
     }
 
+    function onRateChange() {
+      const rateVal = document.getElementById('jpy-rate-input').value;
+      localStorage.setItem('trip_jpy_exchange_rate', rateVal);
+      renderBills();
+    }
+
     async function addBill() {
       const name = document.getElementById('bill-name').value.trim() || '未命名花費';
       const twd = parseFloat(document.getElementById('bill-twd').value) || 0;
@@ -2026,20 +2082,46 @@
       document.getElementById('li-pay').innerText = `NT$ ${totalLiTwd.toLocaleString()} ｜ ¥ ${totalLiJpy.toLocaleString()}`;
       document.getElementById('lin-pay').innerText = `NT$ ${totalLinTwd.toLocaleString()} ｜ ¥ ${totalLinJpy.toLocaleString()}`;
 
+      // 4:3 分帳計算（李家 4 人、林家 3 人，共 7 人）
       const grandTotalTwd = totalLiTwd + totalLinTwd;
       const grandTotalJpy = totalLiJpy + totalLinJpy;
       const liShareTwd = (grandTotalTwd / 7) * 4;
       const liShareJpy = (grandTotalJpy / 7) * 4;
-      const liBalanceTwd = totalLiTwd - liShareTwd;
+      const liBalanceTwd = totalLiTwd - liShareTwd; // 正數代表李家多付，林家需找補李家
       const liBalanceJpy = totalLiJpy - liShareJpy;
 
-      let settleText = '無欠款 / 款項平衡';
-      if (liBalanceTwd > 0.5 || liBalanceJpy > 0.5) {
-        settleText = `👉 林家需找補李家: NT$ ${Math.round(liBalanceTwd).toLocaleString()} ${liBalanceJpy > 0 ? '＆ ¥' + Math.round(liBalanceJpy).toLocaleString() : ''}`;
-      } else if (liBalanceTwd < -0.5 || liBalanceJpy < -0.5) {
-        settleText = `👉 李家需找補林家: NT$ ${Math.round(Math.abs(liBalanceTwd)).toLocaleString()} ${liBalanceJpy < 0 ? '＆ ¥' + Math.round(Math.abs(liBalanceJpy)).toLocaleString() : ''}`;
+      // 1. 分幣別明細顯示
+      let parts = [];
+      if (Math.abs(liBalanceTwd) >= 0.5) {
+        parts.push(liBalanceTwd > 0
+          ? `林家給李家 NT$ ${Math.round(liBalanceTwd).toLocaleString()}`
+          : `李家給林家 NT$ ${Math.round(Math.abs(liBalanceTwd)).toLocaleString()}`);
       }
-      document.getElementById('settlement').innerText = settleText;
+      if (Math.abs(liBalanceJpy) >= 0.5) {
+        parts.push(liBalanceJpy > 0
+          ? `林家給李家 ¥ ${Math.round(liBalanceJpy).toLocaleString()}`
+          : `李家給林家 ¥ ${Math.round(Math.abs(liBalanceJpy)).toLocaleString()}`);
+      }
+      document.getElementById('settlement').innerText = parts.length > 0 ? parts.join(' ； ') : '無欠款 / 款項平衡';
+
+      // 2. 合併匯率換算為單一台幣一次找補
+      const rateEl = document.getElementById('jpy-rate-input');
+      const rate = rateEl ? (parseFloat(rateEl.value) || 0) : 0.215;
+      const mergedLiBalanceTwd = liBalanceTwd + (liBalanceJpy * rate);
+      const mergedBox = document.getElementById('merged-settlement');
+
+      if (mergedBox) {
+        if (Math.round(mergedLiBalanceTwd) > 0) {
+          mergedBox.className = 'merged-settle';
+          mergedBox.innerText = `💱 合併台幣一次找補：林家給李家 NT$ ${Math.round(mergedLiBalanceTwd).toLocaleString()}`;
+        } else if (Math.round(mergedLiBalanceTwd) < 0) {
+          mergedBox.className = 'merged-settle';
+          mergedBox.innerText = `💱 合併台幣一次找補：李家給林家 NT$ ${Math.round(Math.abs(mergedLiBalanceTwd)).toLocaleString()}`;
+        } else {
+          mergedBox.className = 'merged-settle balanced';
+          mergedBox.innerText = '💱 合併為台幣一次找補：無欠款 / 款項平衡';
+        }
+      }
     }
 
     // 天氣動態顯示邏輯
@@ -2136,6 +2218,11 @@
       if (savedDates) document.getElementById('display-dates').innerText = savedDates;
       const savedLocs = localStorage.getItem('custom_trip_locations');
       if (savedLocs) document.getElementById('display-locations').innerText = savedLocs;
+
+      const savedRate = localStorage.getItem('trip_jpy_exchange_rate');
+      if (savedRate && document.getElementById('jpy-rate-input')) {
+        document.getElementById('jpy-rate-input').value = savedRate;
+      }
 
       renderItinerary();
       renderPackingList();
