@@ -63,6 +63,25 @@
       justify-content: flex-end;
     }
 
+    .sync-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(15, 23, 42, 0.68);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 5px 11px;
+      border-radius: 20px;
+      color: #e2e8f0;
+      font-size: 0.7rem;
+      font-weight: 700;
+      cursor: pointer;
+      z-index: 2;
+    }
+    .sync-badge.online { color: #86efac; border-color: rgba(134, 239, 172, 0.5); }
+    .sync-badge.local { color: #fde047; border-color: rgba(253, 224, 71, 0.5); }
+
     .change-cover-btn {
       position: absolute;
       top: 12px;
@@ -101,16 +120,8 @@
       text-shadow: 0 2px 4px rgba(0,0,0,0.6);
     }
 
-    .hero-dates {
-      font-size: 0.82rem;
-      font-weight: 700;
-      opacity: 0.95;
-    }
-
-    .hero-locations {
-      font-size: 0.72rem;
-      opacity: 0.9;
-    }
+    .hero-dates { font-size: 0.82rem; font-weight: 700; opacity: 0.95; }
+    .hero-locations { font-size: 0.72rem; opacity: 0.9; }
 
     /* 八大核心主選單導航列 */
     .tab-nav-wrapper {
@@ -274,10 +285,7 @@
       background: #bae6fd;
     }
 
-    .t-item {
-      position: relative;
-      margin-bottom: 16px;
-    }
+    .t-item { position: relative; margin-bottom: 16px; }
     .t-dot {
       position: absolute;
       left: -24px;
@@ -294,22 +302,9 @@
       align-items: center;
       justify-content: center;
     }
-    .t-time {
-      font-size: 0.74rem;
-      font-weight: 800;
-      color: #e11d48;
-    }
-    .t-title {
-      font-size: 0.88rem;
-      font-weight: 800;
-      color: var(--text-main);
-      margin: 1px 0;
-    }
-    .t-desc {
-      font-size: 0.78rem;
-      color: var(--text-sub);
-      line-height: 1.45;
-    }
+    .t-time { font-size: 0.74rem; font-weight: 800; color: #e11d48; }
+    .t-title { font-size: 0.88rem; font-weight: 800; color: var(--text-main); margin: 1px 0; }
+    .t-desc { font-size: 0.78rem; color: var(--text-sub); line-height: 1.45; }
 
     /* 每日行程備忘方塊 */
     .memo-block {
@@ -346,8 +341,30 @@
       margin-bottom: 8px;
       display: flex;
       align-items: center;
+      justify-content: space-between;
       gap: 6px;
     }
+    .cloud-pill {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 10px;
+      background: #dcfce7;
+      color: #15803d;
+    }
+    .cloud-pill.offline { background: #fef9c3; color: #a16207; }
+
+    .btn-refresh-sync {
+      background: #e0f2fe;
+      border: 1px solid #7dd3fc;
+      color: var(--primary-dark);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
     .memo-input {
       width: 100%;
       padding: 8px 10px;
@@ -359,16 +376,18 @@
     }
     .memo-input:focus { outline: none; border-color: var(--primary); }
     .memo-btn {
-      padding: 8px 12px;
+      width: 100%;
+      padding: 9px 12px;
       background: var(--primary);
       color: white;
       border: none;
       border-radius: 10px;
       font-weight: 700;
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       cursor: pointer;
       transition: all 0.2s;
     }
+    .memo-btn:disabled { opacity: 0.6; cursor: not-allowed; }
     .memo-card {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
@@ -377,19 +396,8 @@
       margin-bottom: 8px;
       position: relative;
     }
-    .memo-author {
-      font-size: 0.74rem;
-      font-weight: 800;
-      color: var(--primary);
-      margin-bottom: 3px;
-    }
-    .memo-text {
-      font-size: 0.8rem;
-      color: var(--text-main);
-      line-height: 1.45;
-      margin-bottom: 4px;
-      white-space: pre-wrap;
-    }
+    .memo-author { font-size: 0.74rem; font-weight: 800; color: var(--primary); margin-bottom: 3px; }
+    .memo-text { font-size: 0.8rem; color: var(--text-main); line-height: 1.45; margin-bottom: 4px; white-space: pre-wrap; }
     .memo-link-btn {
       display: inline-flex;
       align-items: center;
@@ -473,19 +481,8 @@
       color: var(--primary-dark);
       margin-bottom: 6px;
     }
-    .packing-bar-bg {
-      width: 100%;
-      height: 8px;
-      background: #e0f2fe;
-      border-radius: 999px;
-      overflow: hidden;
-    }
-    .packing-bar-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, #0284c7, #38bdf8);
-      transition: width 0.25s ease;
-    }
+    .packing-bar-bg { width: 100%; height: 8px; background: #e0f2fe; border-radius: 999px; overflow: hidden; }
+    .packing-bar-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #0284c7, #38bdf8); transition: width 0.25s ease; }
     .packing-cat-title {
       font-size: 0.82rem;
       font-weight: 800;
@@ -506,37 +503,12 @@
       cursor: pointer;
       transition: all 0.15s;
     }
-    .packing-row.checked {
-      background: #f8fafc;
-      border-color: #cbd5e1;
-    }
-    .packing-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex: 1;
-    }
-    .packing-checkbox {
-      width: 18px;
-      height: 18px;
-      accent-color: var(--primary);
-      cursor: pointer;
-    }
-    .packing-label {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--text-main);
-    }
-    .packing-row.checked .packing-label {
-      text-decoration: line-through;
-      color: #94a3b8;
-    }
-    .packing-del {
-      color: #cbd5e1;
-      font-size: 0.8rem;
-      font-weight: bold;
-      padding: 2px 6px;
-    }
+    .packing-row.checked { background: #f8fafc; border-color: #cbd5e1; }
+    .packing-left { display: flex; align-items: center; gap: 10px; flex: 1; }
+    .packing-checkbox { width: 18px; height: 18px; accent-color: var(--primary); cursor: pointer; }
+    .packing-label { font-size: 0.8rem; font-weight: 600; color: var(--text-main); }
+    .packing-row.checked .packing-label { text-decoration: line-through; color: #94a3b8; }
+    .packing-del { color: #cbd5e1; font-size: 0.8rem; font-weight: bold; padding: 2px 6px; }
     .packing-del:hover { color: #ef4444; }
 
     /* 記帳模組樣式 */
@@ -557,6 +529,7 @@
       width: 100%; padding: 10px; background: var(--primary); color: white; border: none;
       border-radius: 10px; font-weight: 700; font-size: 0.85rem; cursor: pointer; margin-bottom: 12px;
     }
+    .btn-add-bill:disabled { opacity: 0.6; cursor: not-allowed; }
 
     .bill-item { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #f1f5f9; font-size: 0.8rem; }
     .bill-item .desc { font-weight: 700; }
@@ -613,15 +586,15 @@
 </head>
 <body>
 
-  <!-- 本地上傳隱藏 input -->
+  <!-- 本地上傳封面隱藏 input -->
   <input type="file" id="coverFileInput" accept="image/*" style="display: none;" onchange="handleFileUpload(this)">
-  <input type="file" id="memoFileInput" accept="image/*" style="display: none;" onchange="handleMemoFileUpload(this)">
 
   <div class="container">
 
     <!-- 頂部自拍封面 -->
     <div class="hero-wrapper">
       <div class="hero-card" id="hero-banner-image">
+        <div class="sync-badge" id="global-sync-badge" onclick="fetchCloudData(true)" title="點擊立即與 Google 試算表同步">⏳ 連線試算表中...</div>
         <button class="change-cover-btn" onclick="openCoverModal()">📷 更換封面</button>
         <div class="hero-caption">
           <div class="hero-title" id="display-title">東北雪國歷險記 ❄️</div>
@@ -668,20 +641,22 @@
         <!-- JS 動態渲染行程內容、時間軸、建議出門時間與備忘錄 -->
       </div>
 
-      <!-- 每日行程專屬：使用者自訂輸入（文字、連結、圖片） -->
+      <!-- 每日行程專屬：使用者自訂輸入（Google 試算表同步，純文字與網址） -->
       <div class="card">
-        <div class="user-memo-title">💬 當日自訂備忘錄（可輸入文字、網址或相片）</div>
+        <div class="user-memo-title">
+          <span>💬 當日自訂備忘錄（共用試算表）</span>
+          <div style="display:flex; align-items:center; gap:5px;">
+            <span class="cloud-pill" id="memo-sync-pill">📊 試算表同步</span>
+            <button class="btn-refresh-sync" onclick="fetchCloudData(true)">🔄 同步</button>
+          </div>
+        </div>
         <div style="display:flex; flex-direction:column; gap:6px; margin-bottom:10px;">
           <input type="text" id="memo-user-name" class="memo-input" placeholder="您的暱稱（例：李爸、林媽）">
           <textarea id="memo-user-text" class="memo-input" rows="2" placeholder="輸入文字備忘、心得、想去的地點..."></textarea>
-          <input type="url" id="memo-user-url" class="memo-input" placeholder="張貼相關連結 / IG / Google地圖 (選填)">
-          <input type="text" id="memo-user-img-url" class="memo-input" placeholder="貼上圖片網址 URL (選填)">
+          <input type="url" id="memo-user-url" class="memo-input" placeholder="張貼相關連結 / IG / Google地圖網址 (選填)">
+          <input type="url" id="memo-user-img-url" class="memo-input" placeholder="貼上網路圖片網址 URL (選填，照片請傳 LINE 相簿)">
           
-          <div style="display:flex; gap:6px;">
-            <button class="memo-btn" style="flex:1; background:#475569;" onclick="document.getElementById('memoFileInput').click()">📁 上傳照片截圖</button>
-            <button class="memo-btn" style="flex:1;" onclick="addUserMemo()">📌 新增備忘</button>
-          </div>
-          <div id="memo-upload-status" style="font-size:0.7rem; color:var(--primary); font-weight:700;"></div>
+          <button class="memo-btn" id="btn-add-memo" onclick="addUserMemo()">📌 新增並同步至試算表</button>
         </div>
 
         <div style="font-weight:800; font-size:0.8rem; color:var(--primary-dark); margin:10px 0 6px;">📋 本日已儲存的備忘列表：</div>
@@ -716,7 +691,6 @@
         <div class="card-badge">HOTELS · 雙家庭住宿清單與付款註記</div>
         <h3 class="card-title">🏨 飯店明細與訂房現況</h3>
 
-        <!-- 飯店 1 -->
         <div class="traffic-item">
           <div class="traffic-seq">1/27 ~ 1/29 (2晚)</div>
           <div class="traffic-name">APA飯店 京成上野站前 (APA Hotel Keisei Ueno-Ekimae)</div>
@@ -729,7 +703,6 @@
           </div>
         </div>
 
-        <!-- 飯店 2 -->
         <div class="traffic-item">
           <div class="traffic-seq">1/29 ~ 1/31 (2晚)</div>
           <div class="traffic-name">東橫 INN 仙台站西口中央</div>
@@ -742,7 +715,6 @@
           </div>
         </div>
 
-        <!-- 飯店 3 -->
         <div class="traffic-item">
           <div class="traffic-seq">1/31 ~ 2/1 (1晚)</div>
           <div class="traffic-name">藏王 高見屋 LUCENT (Takamiya Hotel Lucent)</div>
@@ -755,7 +727,6 @@
           </div>
         </div>
 
-        <!-- 飯店 4 -->
         <div class="traffic-item">
           <div class="traffic-seq">2/1 ~ 2/2 (1晚)</div>
           <div class="traffic-name">藏王國際大飯店 (Zao Kokusai Hotel)</div>
@@ -769,7 +740,6 @@
           </div>
         </div>
 
-        <!-- 飯店 5 -->
         <div class="traffic-item">
           <div class="traffic-seq">2/2 ~ 2/3 (1晚)</div>
           <div class="traffic-name">仙台西口大和魯內飯店 (Daiwa Roynet Hotel Sendai-Nishiguchi)</div>
@@ -789,7 +759,6 @@
         <div class="card-badge">BOOKING SCHEDULE & DEPARTURE TIMES</div>
         <h3 class="card-title">🚅 交通順序、最早訂票時間與建議出門時間</h3>
 
-        <!-- 交通 1 -->
         <div class="traffic-item">
           <div class="traffic-seq">序號 1 · 1/27 (Day 1)</div>
           <div class="traffic-name">京成電鐵 Skyliner 特急（成田機場 ➔ 京成上野）</div>
@@ -804,7 +773,6 @@
           </div>
         </div>
 
-        <!-- 交通 2 -->
         <div class="traffic-item">
           <div class="traffic-seq">序號 2 · 1/27~1/28 (Day 1~2)</div>
           <div class="traffic-name">東京市區地鐵（銀座線 / 都營淺草線 / JR總武線）</div>
@@ -818,7 +786,6 @@
           </div>
         </div>
 
-        <!-- 交通 3 -->
         <div class="traffic-item">
           <div class="traffic-seq">序號 3 · 1/29 (Day 3)</div>
           <div class="traffic-name">JR 東北新幹線 Hayabusa 號（上野站 ➔ 仙台站）</div>
@@ -833,7 +800,6 @@
           </div>
         </div>
 
-        <!-- 交通 4 -->
         <div class="traffic-item">
           <div class="traffic-seq">序號 4 · 1/30 (Day 4)</div>
           <div class="traffic-name">KKday 7人包車半日遊（狐狸村 ➔ 仙台站下車）＋ JR 仙石線往松島</div>
@@ -848,7 +814,6 @@
           </div>
         </div>
 
-        <!-- 交通 5 -->
         <div class="traffic-item">
           <div class="traffic-seq">序號 5 · 1/31~2/1 (Day 5~6)</div>
           <div class="traffic-name">7人包車 ＆ 銀山「大正浪漫館接駁巴士」＆ 藏王飯店接駁</div>
@@ -864,7 +829,6 @@
           </div>
         </div>
 
-        <!-- 交通 6 -->
         <div class="traffic-item">
           <div class="traffic-seq">序號 6 · 2/2 (Day 7)</div>
           <div class="traffic-name">山交冬季高速巴士（藏王溫泉巴士站 ➔ 仙台站東口）</div>
@@ -879,7 +843,6 @@
           </div>
         </div>
 
-        <!-- 交通 7 -->
         <div class="traffic-item">
           <div class="traffic-seq">序號 7 · 2/3 (Day 8)</div>
           <div class="traffic-name">仙台機場 Access 線（仙台站 ➔ 仙台機場航廈）</div>
@@ -898,9 +861,8 @@
     <section id="tab-packing" class="tab-content">
       <div class="card">
         <div class="card-badge">WINTER PACKING CHECKLIST</div>
-        <h3 class="card-title">🧳 冬季雪國行李清單（點擊勾選自動儲存）</h3>
+        <h3 class="card-title">🧳 冬季雪國行李清單（本機獨立勾選存檔）</h3>
 
-        <!-- 打包進度條 -->
         <div class="packing-progress-box">
           <div class="packing-progress-header">
             <span>📦 行李打包完成進度</span>
@@ -911,7 +873,6 @@
           </div>
         </div>
 
-        <!-- 自訂新增行李欄位 -->
         <div style="display:flex; gap:6px; margin-bottom:10px;">
           <select id="new-pack-cat" class="memo-input" style="width:105px; margin-bottom:0; padding:8px 6px;">
             <option value="docs">🪪 證件金融</option>
@@ -919,10 +880,9 @@
             <option value="items">🧴 隨身用品</option>
           </select>
           <input type="text" id="new-pack-name" class="memo-input" style="flex:1; margin-bottom:0;" placeholder="新增自訂行李項目...">
-          <button class="memo-btn" onclick="addCustomPackingItem()">➕ 新增</button>
+          <button class="memo-btn" style="width:auto;" onclick="addCustomPackingItem()">➕ 新增</button>
         </div>
 
-        <!-- 清單渲染容器 -->
         <div id="packing-list-container"></div>
 
         <div style="text-align:right; margin-top:10px;">
@@ -1019,10 +979,10 @@
       </div>
     </section>
 
-    <!-- 7. 花費紀錄 (Billing) -->
+    <!-- 7. 花費紀錄 (Billing - Google 試算表同步) -->
     <section id="tab-billing" class="tab-content">
       <div class="card">
-        <div class="card-badge">SPLIT BILL · 4:3 RATIO</div>
+        <div class="card-badge">SPLIT BILL · 4:3 RATIO · GOOGLE SHEETS</div>
         <h3 class="card-title">💰 雙家庭代墊記帳與自動結算 (李家4人 : 林家3人)</h3>
         
         <div class="pay-switch">
@@ -1043,9 +1003,15 @@
           </div>
         </div>
 
-        <button class="btn-add-bill" onclick="addBill()">➕ 新增代墊花費紀錄</button>
+        <button class="btn-add-bill" id="btn-add-bill" onclick="addBill()">➕ 新增並同步至試算表</button>
 
-        <div style="font-weight:800; font-size:0.85rem; color:var(--primary-dark); margin:10px 0 6px;">📝 已記錄款項清單：</div>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin:10px 0 6px;">
+          <span style="font-weight:800; font-size:0.85rem; color:var(--primary-dark);">📝 已記錄款項清單：</span>
+          <div style="display:flex; align-items:center; gap:5px;">
+            <span class="cloud-pill" id="bill-sync-pill">📊 試算表同步</span>
+            <button class="btn-refresh-sync" onclick="fetchCloudData(true)">🔄 同步</button>
+          </div>
+        </div>
         <div id="bill-list"></div>
 
         <div class="summary-card">
@@ -1063,7 +1029,6 @@
         <div class="card-badge">ENTRY, FLIGHT & BOOKING CHECKLIST</div>
         <h3 class="card-title">ℹ️ 入境申請、虎航預辦登機與購票須知</h3>
         
-        <!-- 1. 日本入境申請 -->
         <div class="traffic-item">
           <div class="traffic-seq">1. 日本入境申報（出發前必填）</div>
           <div class="traffic-name">Visit Japan Web (VJW) 線上入境與海關申報</div>
@@ -1073,7 +1038,6 @@
           </div>
         </div>
 
-        <!-- 2. 虎航網路預辦登機 -->
         <div class="traffic-item">
           <div class="traffic-seq">2. 台灣虎航網路預辦登機</div>
           <div class="traffic-name">Tigerair Taiwan 線上報到 (Web Check-in)</div>
@@ -1084,7 +1048,6 @@
           </div>
         </div>
 
-        <!-- 3. 重要訂票與接駁巴士時程總整理 -->
         <div class="traffic-item">
           <div class="traffic-seq">3. 交通與門票開搶時程總整理</div>
           <div class="traffic-name">請設定手機行事曆提醒預約</div>
@@ -1098,7 +1061,6 @@
           </div>
         </div>
 
-        <!-- 4. 雪地防滑與裝備 -->
         <div class="traffic-item">
           <div class="traffic-seq">4. 雪地防滑與隨身緊急聯絡</div>
           <div class="traffic-name">防滑防水雪靴 ＆ 急難救助電話</div>
@@ -1167,10 +1129,37 @@
   </div>
 
   <script>
+    // ==========================================
+    // 🔴 Google Apps Script Web App 串接設定
+    // ==========================================
+    const GAS_WEB_APP_URL = "YOUR_GAS_WEB_APP_URL"; // 請貼上部署後的 /exec 網址
+    const SECRET_TOKEN = "tohoku2027_lilin";       // 需與 Apps Script 中的 SECRET_TOKEN 一致
+
+    function isCloudConfigured() {
+      return GAS_WEB_APP_URL && !GAS_WEB_APP_URL.includes("YOUR_");
+    }
+
+    function updateSyncStatusUI(isOnline, labelText) {
+      const topBadge = document.getElementById('global-sync-badge');
+      const memoPill = document.getElementById('memo-sync-pill');
+      const billPill = document.getElementById('bill-sync-pill');
+      if (topBadge) {
+        topBadge.textContent = labelText;
+        topBadge.className = 'sync-badge ' + (isOnline ? 'online' : 'local');
+      }
+      if (memoPill) {
+        memoPill.textContent = isOnline ? '📊 試算表已同步' : '📱 本機離線模式';
+        memoPill.className = 'cloud-pill' + (isOnline ? '' : ' offline');
+      }
+      if (billPill) {
+        billPill.textContent = isOnline ? '📊 試算表已同步' : '📱 本機離線模式';
+        billPill.className = 'cloud-pill' + (isOnline ? '' : ' offline');
+      }
+    }
+
     let currentTab = 'itinerary';
     let currentDay = 1;
     let currentPlan = 'A';
-    let tempMemoImgBase64 = '';
 
     // 每日行程方案資料庫
     const scheduleDatabase = {
@@ -1686,20 +1675,21 @@
       currentTab = tabId;
       updateWeatherDisplay();
       window.scrollTo({ top: 160, behavior: 'smooth' });
+      if (tabId === 'billing' || tabId === 'itinerary') {
+        fetchCloudData(false);
+      }
     }
 
     // ==========================================
     // 行李清單勾選模組 (Packing List)
     // ==========================================
     const defaultPackingData = [
-      // 證件與金融
       { id: 'p1', cat: 'docs', name: '護照正本（確認效期 6 個月以上，大人＋小孩共 7 本）', checked: false },
       { id: 'p2', cat: 'docs', name: 'Visit Japan Web (VJW) 入境＋海關 QR Code 截圖', checked: false },
       { id: 'p3', cat: 'docs', name: '台灣虎航電子機票行程單 ＆ 網路預辦登機截圖', checked: false },
       { id: 'p4', cat: 'docs', name: '日圓現金（分裝隨身包與行李箱）＆ 海外高回饋信用卡', checked: false },
       { id: 'p5', cat: 'docs', name: 'Skyliner / 新幹線 Eki-Net / 飯店訂房確認單截圖', checked: false },
       { id: 'p6', cat: 'docs', name: '海外旅平險 ＋ 不便險保單電子檔（含滑雪運動保障）', checked: false },
-      // 衣物與雪地穿戴
       { id: 'p7', cat: 'clothes', name: '防滑防水高筒雪靴（深紋鞋底，大人小孩每人 1 雙）', checked: false },
       { id: 'p8', cat: 'clothes', name: '防風防水羽絨外套 / 滑雪外套', checked: false },
       { id: 'p9', cat: 'clothes', name: '吸濕排汗發熱衣（內層，建議每人 3～4 件替換）', checked: false },
@@ -1708,7 +1698,6 @@
       { id: 'p12', cat: 'clothes', name: '羊毛厚襪 / 及膝滑雪長襪（多帶幾雙防濕冷）', checked: false },
       { id: 'p13', cat: 'clothes', name: '毛帽（需蓋住耳朵）、圍脖 / 圍巾、防風觸控手套', checked: false },
       { id: 'p14', cat: 'clothes', name: '睡衣、貼身內衣褲（飯店有投幣洗衣機可減少件數）', checked: false },
-      // 隨身與雪地用品
       { id: 'p15', cat: 'items', name: '日本上網 eSIM / SIM 卡 ＆ 手機開通 Suica / ICOCA 並儲值', checked: false },
       { id: 'p16', cat: 'items', name: '大容量行動電源（務必放隨身手提行李，嚴禁托運！）', checked: false },
       { id: 'p17', cat: 'items', name: '手機充電線、多孔 USB 充電頭（日本雙平腳插座免轉接頭）', checked: false },
@@ -1754,7 +1743,6 @@
 
       container.innerHTML = html;
 
-      // 更新進度條
       const total = packingItems.length;
       const done = packingItems.filter(i => i.checked).length;
       const pct = total === 0 ? 0 : Math.round((done / total) * 100);
@@ -1799,57 +1787,138 @@
       renderPackingList();
     }
 
-    // 每日行程自訂輸入邏輯（文字、連結、圖片）
+    // ==========================================
+    // Google 試算表雙向同步模組（花費紀錄 ＋ 每日備忘錄，純文字與網址）
+    // ==========================================
+    function getDefaultBills() {
+      return [
+        { id: 101, payee: 'lin', name: '1/27~29 APA上野京成 (3雙1單 林媽AGODA預付)', twd: 0, jpy: 0 },
+        { id: 102, payee: 'li',  name: '1/29~31 仙台東橫INN西口 (李媽官網訂尚未付款)', twd: 0, jpy: 0 },
+        { id: 103, payee: 'li',  name: '1/31 藏王高見屋 LUCENT (李媽官網兩家皆已付款)', twd: 0, jpy: 0 },
+        { id: 104, payee: 'lin', name: '2/1 藏王國際大飯店 (林媽AGODA/李媽官網皆付款)', twd: 0, jpy: 0 },
+        { id: 105, payee: 'lin', name: '2/2 仙台西口大和魯內 (林媽AGODA預定李媽未付)', twd: 0, jpy: 0 }
+      ];
+    }
+
+    let activePayee = 'li';
+    let bills = JSON.parse(localStorage.getItem('trip_bills_data_v5'));
+    if (!bills || bills.length === 0) {
+      bills = getDefaultBills();
+      localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
+    }
+
     let userMemos = JSON.parse(localStorage.getItem('trip_user_memos_v5')) || [];
 
-    function handleMemoFileUpload(input) {
-      if (input.files && input.files[0]) {
-        const file = input.files[0];
-        const reader = new FileReader();
-        reader.onload = function(e) {
-          tempMemoImgBase64 = e.target.result;
-          document.getElementById('memo-upload-status').innerText = `✅ 照片已就緒: ${file.name}`;
-        };
-        reader.readAsDataURL(file);
+    async function fetchCloudData(showToast = false) {
+      if (!isCloudConfigured()) {
+        updateSyncStatusUI(false, '🟡 尚未填入 GAS 網址 (目前為本機模式)');
+        return;
+      }
+      updateSyncStatusUI(true, '⏳ 正在從試算表同步...');
+      try {
+        const url = `${GAS_WEB_APP_URL}?token=${encodeURIComponent(SECRET_TOKEN)}&t=${Date.now()}`;
+        const res = await fetch(url);
+        const data = await res.json();
+        if (data.error) throw new Error(data.error);
+
+        // 若試算表 bills 分頁尚為空，自動把 5 筆預設住宿寫入試算表
+        if (Array.isArray(data.bills) && data.bills.length === 0) {
+          const defaults = getDefaultBills();
+          for (const item of defaults) {
+            await postCloudAction("bills", "add", item);
+          }
+          bills = defaults;
+        } else if (Array.isArray(data.bills)) {
+          bills = data.bills;
+        }
+
+        if (Array.isArray(data.memos)) {
+          userMemos = data.memos;
+        }
+
+        localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
+        localStorage.setItem('trip_user_memos_v5', JSON.stringify(userMemos));
+        renderBills();
+        renderUserMemos();
+        updateSyncStatusUI(true, '🟢 試算表已同步');
+        if (showToast) alert('✅ 已從 Google 試算表同步最新資料！');
+      } catch (err) {
+        console.error('同步失敗：', err);
+        updateSyncStatusUI(false, '🔴 連線失敗 (已載入本機快取)');
+        if (showToast) alert('同步失敗，請確認網路或 GAS 部署網址：' + err.message);
       }
     }
 
-    function addUserMemo() {
+    async function postCloudAction(type, action, payloadObj) {
+      const res = await fetch(GAS_WEB_APP_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+          token: SECRET_TOKEN,
+          type: type,
+          action: action,
+          ...payloadObj
+        })
+      });
+      const result = await res.json();
+      if (result.error) throw new Error(result.error);
+      return result;
+    }
+
+    async function addUserMemo() {
       const author = document.getElementById('memo-user-name').value.trim() || '旅伴';
       const text = document.getElementById('memo-user-text').value.trim();
       const url = document.getElementById('memo-user-url').value.trim();
-      const imgUrlInput = document.getElementById('memo-user-img-url').value.trim();
-      const finalImg = tempMemoImgBase64 || imgUrlInput;
+      const imgUrl = document.getElementById('memo-user-img-url').value.trim();
 
-      if (!text && !url && !finalImg) {
-        return alert('請輸入文字說明、張貼連結或上傳圖片！');
+      if (!text && !url && !imgUrl) {
+        return alert('請輸入文字說明、張貼連結或圖片網址！');
       }
 
-      userMemos.push({
+      const btn = document.getElementById('btn-add-memo');
+      btn.disabled = true;
+      btn.textContent = '⏳ 寫入試算表中...';
+
+      const newMemo = {
         id: Date.now(),
         day: currentDay,
         author: author,
         text: text,
         url: url,
-        image: finalImg
-      });
+        image: imgUrl
+      };
 
-      localStorage.setItem('trip_user_memos_v5', JSON.stringify(userMemos));
+      try {
+        if (isCloudConfigured()) {
+          await postCloudAction("memos", "add", { data: newMemo });
+        }
+        userMemos.push(newMemo);
+        localStorage.setItem('trip_user_memos_v5', JSON.stringify(userMemos));
+        renderUserMemos();
 
-      document.getElementById('memo-user-text').value = '';
-      document.getElementById('memo-user-url').value = '';
-      document.getElementById('memo-user-img-url').value = '';
-      document.getElementById('memoFileInput').value = '';
-      document.getElementById('memo-upload-status').innerText = '';
-      tempMemoImgBase64 = '';
-
-      renderUserMemos();
+        document.getElementById('memo-user-text').value = '';
+        document.getElementById('memo-user-url').value = '';
+        document.getElementById('memo-user-img-url').value = '';
+      } catch (err) {
+        alert('寫入試算表失敗：' + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '📌 新增並同步至試算表';
+      }
     }
 
-    function deleteUserMemo(id) {
-      userMemos = userMemos.filter(m => m.id !== id);
-      localStorage.setItem('trip_user_memos_v5', JSON.stringify(userMemos));
-      renderUserMemos();
+    async function deleteUserMemo(id) {
+      if (!confirm('確定要刪除這則備忘嗎？（Google 試算表內也會同步移除）')) return;
+      try {
+        if (isCloudConfigured()) {
+          await postCloudAction("memos", "delete", { id: id });
+        }
+        userMemos = userMemos.filter(m => m.id !== id);
+        localStorage.setItem('trip_user_memos_v5', JSON.stringify(userMemos));
+        renderUserMemos();
+      } catch (err) {
+        alert('刪除失敗：' + err.message);
+      }
     }
 
     function renderUserMemos() {
@@ -1857,9 +1926,9 @@
       if (!list) return;
       list.innerHTML = '';
 
-      const dayMemos = userMemos.filter(m => m.day === currentDay);
+      const dayMemos = userMemos.filter(m => Number(m.day) === currentDay);
       if (dayMemos.length === 0) {
-        list.innerHTML = `<div style="font-size:0.75rem; color:#94a3b8; text-align:center; padding:10px;">Day ${currentDay} 尚無自訂備忘，歡迎留下私房景點、必買清單或美照！</div>`;
+        list.innerHTML = `<div style="font-size:0.75rem; color:#94a3b8; text-align:center; padding:10px;">Day ${currentDay} 尚無自訂備忘，歡迎留下私房景點或必買清單！</div>`;
         return;
       }
 
@@ -1874,6 +1943,103 @@
           </div>
         `;
       });
+    }
+
+    function setPayee(payee) {
+      activePayee = payee;
+      document.getElementById('pay-opt-li').classList.toggle('active', payee === 'li');
+      document.getElementById('pay-opt-lin').classList.toggle('active', payee === 'lin');
+    }
+
+    async function addBill() {
+      const name = document.getElementById('bill-name').value.trim() || '未命名花費';
+      const twd = parseFloat(document.getElementById('bill-twd').value) || 0;
+      const jpy = parseFloat(document.getElementById('bill-jpy').value) || 0;
+      if (twd === 0 && jpy === 0) return alert('請輸入花費金額！');
+
+      const btn = document.getElementById('btn-add-bill');
+      btn.disabled = true;
+      btn.textContent = '⏳ 寫入試算表中...';
+
+      const newBill = { id: Date.now(), payee: activePayee, name, twd, jpy };
+
+      try {
+        if (isCloudConfigured()) {
+          await postCloudAction("bills", "add", { data: newBill });
+        }
+        bills.push(newBill);
+        localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
+        renderBills();
+
+        document.getElementById('bill-name').value = '';
+        document.getElementById('bill-twd').value = '0';
+        document.getElementById('bill-jpy').value = '0';
+      } catch (err) {
+        alert('寫入試算表失敗：' + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '➕ 新增並同步至試算表';
+      }
+    }
+
+    async function deleteBill(id) {
+      if (!confirm('確定要刪除這筆花費紀錄嗎？（Google 試算表內也會同步移除）')) return;
+      try {
+        if (isCloudConfigured()) {
+          await postCloudAction("bills", "delete", { id: id });
+        }
+        bills = bills.filter(b => b.id !== id);
+        localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
+        renderBills();
+      } catch (err) {
+        alert('刪除花費失敗：' + err.message);
+      }
+    }
+
+    function renderBills() {
+      const list = document.getElementById('bill-list');
+      if (!list) return;
+      list.innerHTML = '';
+      let totalLiTwd = 0, totalLiJpy = 0, totalLinTwd = 0, totalLinJpy = 0;
+
+      bills.forEach(b => {
+        const isLi = b.payee === 'li';
+        const bTwd = Number(b.twd) || 0;
+        const bJpy = Number(b.jpy) || 0;
+        if (isLi) { totalLiTwd += bTwd; totalLiJpy += bJpy; }
+        else { totalLinTwd += bTwd; totalLinJpy += bJpy; }
+
+        list.innerHTML += `
+          <div class="bill-item">
+            <div>
+              <div class="desc">${b.name}</div>
+              <div style="font-size:0.7rem; color:#64748b;">代墊方：${isLi ? '李家代墊' : '林家代墊'}</div>
+            </div>
+            <div style="text-align:right;">
+              <span class="amt">${bTwd > 0 ? 'NT$' + bTwd.toLocaleString() : ''} ${bJpy > 0 ? '¥' + bJpy.toLocaleString() : (bTwd === 0 ? '待輸入金額' : '')}</span>
+              <span class="del" onclick="deleteBill(${b.id})">✕</span>
+            </div>
+          </div>
+        `;
+      });
+
+      document.getElementById('li-pay').innerText = `NT$ ${totalLiTwd.toLocaleString()} ｜ ¥ ${totalLiJpy.toLocaleString()}`;
+      document.getElementById('lin-pay').innerText = `NT$ ${totalLinTwd.toLocaleString()} ｜ ¥ ${totalLinJpy.toLocaleString()}`;
+
+      const grandTotalTwd = totalLiTwd + totalLinTwd;
+      const grandTotalJpy = totalLiJpy + totalLinJpy;
+      const liShareTwd = (grandTotalTwd / 7) * 4;
+      const liShareJpy = (grandTotalJpy / 7) * 4;
+      const liBalanceTwd = totalLiTwd - liShareTwd;
+      const liBalanceJpy = totalLiJpy - liShareJpy;
+
+      let settleText = '無欠款 / 款項平衡';
+      if (liBalanceTwd > 0.5 || liBalanceJpy > 0.5) {
+        settleText = `👉 林家需找補李家: NT$ ${Math.round(liBalanceTwd).toLocaleString()} ${liBalanceJpy > 0 ? '＆ ¥' + Math.round(liBalanceJpy).toLocaleString() : ''}`;
+      } else if (liBalanceTwd < -0.5 || liBalanceJpy < -0.5) {
+        settleText = `👉 李家需找補林家: NT$ ${Math.round(Math.abs(liBalanceTwd)).toLocaleString()} ${liBalanceJpy < 0 ? '＆ ¥' + Math.round(Math.abs(liBalanceJpy)).toLocaleString() : ''}`;
+      }
+      document.getElementById('settlement').innerText = settleText;
     }
 
     // 天氣動態顯示邏輯
@@ -1927,90 +2093,6 @@
       }
     }
 
-    // 記帳模組
-    let activePayee = 'li';
-    let bills = JSON.parse(localStorage.getItem('trip_bills_data_v5'));
-    if (!bills || bills.length === 0) {
-      bills = [
-        { id: 101, payee: 'lin', name: '1/27~29 APA上野京成 (3雙1單 林媽AGODA預付)', twd: 0, jpy: 0 },
-        { id: 102, payee: 'li',  name: '1/29~31 仙台東橫INN西口 (李媽官網訂尚未付款)', twd: 0, jpy: 0 },
-        { id: 103, payee: 'li',  name: '1/31 藏王高見屋 LUCENT (李媽官網兩家皆已付款)', twd: 0, jpy: 0 },
-        { id: 104, payee: 'lin', name: '2/1 藏王國際大飯店 (林媽AGODA/李媽官網皆付款)', twd: 0, jpy: 0 },
-        { id: 105, payee: 'lin', name: '2/2 仙台西口大和魯內 (林媽AGODA預定李媽未付)', twd: 0, jpy: 0 }
-      ];
-      localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
-    }
-
-    function setPayee(payee) {
-      activePayee = payee;
-      document.getElementById('pay-opt-li').classList.toggle('active', payee === 'li');
-      document.getElementById('pay-opt-lin').classList.toggle('active', payee === 'lin');
-    }
-
-    function addBill() {
-      const name = document.getElementById('bill-name').value.trim() || '未命名花費';
-      const twd = parseFloat(document.getElementById('bill-twd').value) || 0;
-      const jpy = parseFloat(document.getElementById('bill-jpy').value) || 0;
-      if (twd === 0 && jpy === 0) return alert('請輸入花費金額！');
-
-      bills.push({ id: Date.now(), payee: activePayee, name, twd, jpy });
-      localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
-      document.getElementById('bill-name').value = '';
-      document.getElementById('bill-twd').value = '0';
-      document.getElementById('bill-jpy').value = '0';
-      renderBills();
-    }
-
-    function deleteBill(id) {
-      bills = bills.filter(b => b.id !== id);
-      localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
-      renderBills();
-    }
-
-    function renderBills() {
-      const list = document.getElementById('bill-list');
-      if (!list) return;
-      list.innerHTML = '';
-      let totalLiTwd = 0, totalLiJpy = 0, totalLinTwd = 0, totalLinJpy = 0;
-
-      bills.forEach(b => {
-        const isLi = b.payee === 'li';
-        if (isLi) { totalLiTwd += b.twd; totalLiJpy += b.jpy; }
-        else { totalLinTwd += b.twd; totalLinJpy += b.jpy; }
-
-        list.innerHTML += `
-          <div class="bill-item">
-            <div>
-              <div class="desc">${b.name}</div>
-              <div style="font-size:0.7rem; color:#64748b;">代墊方：${isLi ? '李家代墊' : '林家代墊'}</div>
-            </div>
-            <div style="text-align:right;">
-              <span class="amt">${b.twd > 0 ? 'NT$' + b.twd.toLocaleString() : ''} ${b.jpy > 0 ? '¥' + b.jpy.toLocaleString() : (b.twd === 0 ? '待輸入金額' : '')}</span>
-              <span class="del" onclick="deleteBill(${b.id})">✕</span>
-            </div>
-          </div>
-        `;
-      });
-
-      document.getElementById('li-pay').innerText = `NT$ ${totalLiTwd.toLocaleString()} ｜ ¥ ${totalLiJpy.toLocaleString()}`;
-      document.getElementById('lin-pay').innerText = `NT$ ${totalLinTwd.toLocaleString()} ｜ ¥ ${totalLinJpy.toLocaleString()}`;
-
-      const grandTotalTwd = totalLiTwd + totalLinTwd;
-      const grandTotalJpy = totalLiJpy + totalLinJpy;
-      const liShareTwd = (grandTotalTwd / 7) * 4;
-      const liShareJpy = (grandTotalJpy / 7) * 4;
-      const liBalanceTwd = totalLiTwd - liShareTwd;
-      const liBalanceJpy = totalLiJpy - liShareJpy;
-
-      let settleText = '無欠款 / 款項平衡';
-      if (liBalanceTwd > 0.5 || liBalanceJpy > 0.5) {
-        settleText = `👉 林家需找補李家: NT$ ${Math.round(liBalanceTwd).toLocaleString()} ${liBalanceJpy > 0 ? '＆ ¥' + Math.round(liBalanceJpy).toLocaleString() : ''}`;
-      } else if (liBalanceTwd < -0.5 || liBalanceJpy < -0.5) {
-        settleText = `👉 李家需找補林家: NT$ ${Math.round(Math.abs(liBalanceTwd)).toLocaleString()} ${liBalanceJpy < 0 ? '＆ ¥' + Math.round(Math.abs(liBalanceJpy)).toLocaleString() : ''}`;
-      }
-      document.getElementById('settlement').innerText = settleText;
-    }
-
     // 封面彈窗功能
     function openCoverModal() {
       document.getElementById('input-title').value = document.getElementById('display-title').innerText;
@@ -2059,6 +2141,7 @@
       renderPackingList();
       renderBills();
       updateWeatherDisplay();
+      fetchCloudData(false);
     });
   </script>
 </body>
