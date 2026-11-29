@@ -1,0 +1,26 @@
+{
+  "name": "東北雪國歷險記 ❄️｜家庭旅遊手冊",
+  "short_name": "東北雪國",
+  "description": "2027.01.27 - 02.03 東京、仙台、銀山溫泉、藏王溫泉 7 人雙家庭旅遊手冊、交通與記帳工具",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e0f2fe",
+  "theme_color": "#0284c7",
+  "lang": "zh-TW",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
