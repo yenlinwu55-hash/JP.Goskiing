@@ -43,10 +43,7 @@
     }
 
     /* 頂部封面卡片 */
-    .hero-wrapper {
-      margin-top: 18px;
-      margin-bottom: 12px;
-    }
+    .hero-wrapper { margin-top: 18px; margin-bottom: 12px; }
 
     .hero-card {
       position: relative;
@@ -270,37 +267,15 @@
     .btn-map:hover { background: #e0f2fe; color: var(--primary-dark); }
 
     /* 時間軸 */
-    .timeline {
-      position: relative;
-      padding-left: 24px;
-      margin-bottom: 14px;
-    }
+    .timeline { position: relative; padding-left: 24px; margin-bottom: 14px; }
     .timeline::before {
-      content: '';
-      position: absolute;
-      left: 9px;
-      top: 6px;
-      bottom: 6px;
-      width: 2px;
-      background: #bae6fd;
+      content: ''; position: absolute; left: 9px; top: 6px; bottom: 6px; width: 2px; background: #bae6fd;
     }
-
     .t-item { position: relative; margin-bottom: 16px; }
     .t-dot {
-      position: absolute;
-      left: -24px;
-      top: 0;
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background: #fff;
-      border: 2px solid #e11d48;
-      color: #e11d48;
-      font-size: 0.65rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      position: absolute; left: -24px; top: 0; width: 18px; height: 18px; border-radius: 50%;
+      background: #fff; border: 2px solid #e11d48; color: #e11d48; font-size: 0.65rem;
+      font-weight: 800; display: flex; align-items: center; justify-content: center;
     }
     .t-time { font-size: 0.74rem; font-weight: 800; color: #e11d48; }
     .t-title { font-size: 0.88rem; font-weight: 800; color: var(--text-main); margin: 1px 0; }
@@ -308,26 +283,14 @@
 
     /* 每日行程備忘方塊 */
     .memo-block {
-      background: #f8fafc;
-      border-radius: 12px;
-      padding: 10px 12px;
-      margin-top: 8px;
-      border-left: 4px solid var(--primary);
-      font-size: 0.78rem;
-      line-height: 1.45;
+      background: #f8fafc; border-radius: 12px; padding: 10px 12px; margin-top: 8px;
+      border-left: 4px solid var(--primary); font-size: 0.78rem; line-height: 1.45;
     }
     .memo-block.depart { border-left-color: #10b981; background: #ecfdf5; }
     .memo-block.food { border-left-color: #f59e0b; background: #fffbeb; }
     .memo-block.traffic { border-left-color: #0284c7; background: #f0f9ff; }
     .memo-block.warn { border-left-color: #ef4444; background: #fef2f2; }
-    .memo-block-title {
-      font-weight: 800;
-      font-size: 0.75rem;
-      margin-bottom: 2px;
-      display: flex;
-      align-items: center;
-      gap: 4px;
-    }
+    .memo-block-title { font-weight: 800; font-size: 0.75rem; margin-bottom: 2px; display: flex; align-items: center; gap: 4px; }
     .memo-block.depart .memo-block-title { color: #047857; }
     .memo-block.food .memo-block-title { color: #b45309; }
     .memo-block.traffic .memo-block-title { color: #0369a1; }
@@ -335,129 +298,54 @@
 
     /* 使用者自訂備忘錄留言板 */
     .user-memo-title {
-      font-size: 0.85rem;
-      font-weight: 800;
-      color: var(--primary-dark);
-      margin-bottom: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
+      font-size: 0.85rem; font-weight: 800; color: var(--primary-dark); margin-bottom: 8px;
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
     }
     .cloud-pill {
-      font-size: 0.68rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 10px;
-      background: #dcfce7;
-      color: #15803d;
+      font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 10px;
+      background: #dcfce7; color: #15803d;
     }
     .cloud-pill.offline { background: #fef9c3; color: #a16207; }
 
     .btn-refresh-sync {
-      background: #e0f2fe;
-      border: 1px solid #7dd3fc;
-      color: var(--primary-dark);
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 8px;
-      cursor: pointer;
+      background: #e0f2fe; border: 1px solid #7dd3fc; color: var(--primary-dark);
+      font-size: 0.7rem; font-weight: 700; padding: 3px 8px; border-radius: 8px; cursor: pointer;
     }
 
     .memo-input {
-      width: 100%;
-      padding: 8px 10px;
-      border-radius: 10px;
-      border: 1.5px solid #bae6fd;
-      font-size: 0.8rem;
-      background: #fff;
-      margin-bottom: 6px;
+      width: 100%; padding: 8px 10px; border-radius: 10px; border: 1.5px solid #bae6fd;
+      font-size: 0.8rem; background: #fff; margin-bottom: 6px;
     }
     .memo-input:focus { outline: none; border-color: var(--primary); }
     .memo-btn {
-      width: 100%;
-      padding: 9px 12px;
-      background: var(--primary);
-      color: white;
-      border: none;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 0.82rem;
-      cursor: pointer;
-      transition: all 0.2s;
+      width: 100%; padding: 9px 12px; background: var(--primary); color: white; border: none;
+      border-radius: 10px; font-weight: 700; font-size: 0.82rem; cursor: pointer; transition: all 0.2s;
     }
     .memo-btn:disabled { opacity: 0.6; cursor: not-allowed; }
     .memo-card {
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 12px;
-      padding: 10px 12px;
-      margin-bottom: 8px;
-      position: relative;
+      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px;
+      padding: 10px 12px; margin-bottom: 8px; position: relative;
     }
     .memo-author { font-size: 0.74rem; font-weight: 800; color: var(--primary); margin-bottom: 3px; }
     .memo-text { font-size: 0.8rem; color: var(--text-main); line-height: 1.45; margin-bottom: 4px; white-space: pre-wrap; }
     .memo-link-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: #0284c7;
-      text-decoration: none;
-      background: #e0f2fe;
-      padding: 3px 8px;
-      border-radius: 6px;
-      margin-top: 4px;
+      display: inline-flex; align-items: center; gap: 4px; font-size: 0.72rem; font-weight: 700;
+      color: #0284c7; text-decoration: none; background: #e0f2fe; padding: 3px 8px; border-radius: 6px; margin-top: 4px;
     }
     .memo-img-preview {
-      max-width: 100%;
-      max-height: 180px;
-      border-radius: 8px;
-      margin-top: 6px;
-      display: block;
-      border: 1px solid #cbd5e1;
-      object-fit: cover;
+      max-width: 100%; max-height: 180px; border-radius: 8px; margin-top: 6px;
+      display: block; border: 1px solid #cbd5e1; object-fit: cover;
     }
-    .memo-del-btn {
-      position: absolute;
-      top: 8px;
-      right: 8px;
-      color: #94a3b8;
-      cursor: pointer;
-      font-size: 0.8rem;
-      font-weight: bold;
-    }
+    .memo-del-btn { position: absolute; top: 8px; right: 8px; color: #94a3b8; cursor: pointer; font-size: 0.8rem; font-weight: bold; }
 
     /* 交通清單卡片 */
-    .traffic-item {
-      background: #fff;
-      border: 1px solid #e2e8f0;
-      border-radius: 12px;
-      padding: 12px;
-      margin-bottom: 10px;
-    }
+    .traffic-item { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px; margin-bottom: 10px; }
     .traffic-seq {
-      display: inline-block;
-      background: var(--primary);
-      color: white;
-      font-size: 0.68rem;
-      font-weight: 800;
-      padding: 2px 7px;
-      border-radius: 10px;
-      margin-bottom: 4px;
+      display: inline-block; background: var(--primary); color: white; font-size: 0.68rem;
+      font-weight: 800; padding: 2px 7px; border-radius: 10px; margin-bottom: 4px;
     }
     .traffic-name { font-size: 0.9rem; font-weight: 800; color: var(--text-main); margin-bottom: 3px; }
-    .traffic-tag {
-      display: inline-block;
-      font-size: 0.68rem;
-      font-weight: 700;
-      padding: 2px 6px;
-      border-radius: 6px;
-      margin-right: 4px;
-      margin-bottom: 6px;
-    }
+    .traffic-tag { display: inline-block; font-size: 0.68rem; font-weight: 700; padding: 2px 6px; border-radius: 6px; margin-right: 4px; margin-bottom: 6px; }
     .tag-req { background: #fee2e2; color: #dc2626; }
     .tag-time { background: #fef3c7; color: #b45309; }
     .tag-depart { background: #d1fae5; color: #047857; }
@@ -466,42 +354,14 @@
     .traffic-link { display: inline-block; font-size: 0.72rem; color: #0284c7; font-weight: 700; text-decoration: underline; margin-top: 4px; margin-right: 8px; }
 
     /* 行李清單勾選模組樣式 */
-    .packing-progress-box {
-      background: #f0f9ff;
-      border: 1px solid #bae6fd;
-      border-radius: 12px;
-      padding: 10px 12px;
-      margin-bottom: 12px;
-    }
-    .packing-progress-header {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--primary-dark);
-      margin-bottom: 6px;
-    }
+    .packing-progress-box { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 12px; padding: 10px 12px; margin-bottom: 12px; }
+    .packing-progress-header { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 800; color: var(--primary-dark); margin-bottom: 6px; }
     .packing-bar-bg { width: 100%; height: 8px; background: #e0f2fe; border-radius: 999px; overflow: hidden; }
     .packing-bar-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #0284c7, #38bdf8); transition: width 0.25s ease; }
-    .packing-cat-title {
-      font-size: 0.82rem;
-      font-weight: 800;
-      color: var(--primary-dark);
-      margin: 12px 0 6px;
-      padding-bottom: 4px;
-      border-bottom: 1.5px solid #e0f2fe;
-    }
+    .packing-cat-title { font-size: 0.82rem; font-weight: 800; color: var(--primary-dark); margin: 12px 0 6px; padding-bottom: 4px; border-bottom: 1.5px solid #e0f2fe; }
     .packing-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 8px 10px;
-      background: #fff;
-      border: 1px solid #e2e8f0;
-      border-radius: 10px;
-      margin-bottom: 6px;
-      cursor: pointer;
-      transition: all 0.15s;
+      display: flex; align-items: center; justify-content: space-between; padding: 8px 10px;
+      background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; margin-bottom: 6px; cursor: pointer; transition: all 0.15s;
     }
     .packing-row.checked { background: #f8fafc; border-color: #cbd5e1; }
     .packing-left { display: flex; align-items: center; gap: 10px; flex: 1; }
@@ -511,14 +371,34 @@
     .packing-del { color: #cbd5e1; font-size: 0.8rem; font-weight: bold; padding: 2px 6px; }
     .packing-del:hover { color: #ef4444; }
 
-    /* 記帳模組樣式 */
-    .pay-switch { display: flex; gap: 8px; margin-bottom: 10px; }
+    /* ==========================================
+       進階記帳模組樣式（共同/個別、已分攤/未分攤、私房不同步）
+       ========================================== */
+    .scope-switch { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px; }
+    .scope-opt {
+      padding: 8px 4px; text-align: center; border-radius: 10px;
+      border: 1.5px solid #cbd5e1; font-size: 0.74rem; font-weight: 800;
+      cursor: pointer; background: #fff; color: #475569; transition: all 0.15s;
+    }
+    .scope-opt.active-shared { background: #e0f2fe; border-color: var(--primary); color: var(--primary-dark); }
+    .scope-opt.active-li { background: #fef3c7; border-color: #f59e0b; color: #b45309; }
+    .scope-opt.active-lin { background: #f3e8ff; border-color: #9333ea; color: #6b21a8; }
+
+    .pay-switch { display: flex; gap: 8px; margin-bottom: 8px; }
     .pay-opt {
-      flex: 1; padding: 9px; text-align: center; border-radius: 10px;
-      border: 1.5px solid #bae6fd; font-size: 0.78rem; font-weight: 700;
+      flex: 1; padding: 8px; text-align: center; border-radius: 10px;
+      border: 1.5px solid #bae6fd; font-size: 0.76rem; font-weight: 700;
       cursor: pointer; background: #fff;
     }
     .pay-opt.active { background: #e0f2fe; border-color: var(--primary); color: var(--primary); }
+
+    .private-sync-row {
+      display: flex; align-items: center; gap: 8px;
+      background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px;
+      padding: 7px 10px; margin-bottom: 8px; font-size: 0.75rem; font-weight: 700; color: #334155;
+      cursor: pointer;
+    }
+    .private-sync-row input { width: 16px; height: 16px; accent-color: #0284c7; cursor: pointer; }
 
     .amt-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
     .amt-box { display: flex; flex-direction: column; }
@@ -531,76 +411,83 @@
     }
     .btn-add-bill:disabled { opacity: 0.6; cursor: not-allowed; }
 
-    .bill-item { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #f1f5f9; font-size: 0.8rem; }
-    .bill-item .desc { font-weight: 700; }
-    .bill-item .amt { font-weight: 800; color: var(--primary); }
-    .bill-item .del { color: #ef4444; cursor: pointer; margin-left: 8px; font-weight: bold; }
+    /* 帳單篩選膠囊 */
+    .bill-filter-bar {
+      display: flex; gap: 5px; overflow-x: auto; margin-bottom: 8px; padding-bottom: 2px;
+    }
+    .bill-filter-bar::-webkit-scrollbar { display: none; }
+    .b-filter-chip {
+      padding: 4px 10px; border-radius: 14px; font-size: 0.72rem; font-weight: 700;
+      background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; cursor: pointer; flex-shrink: 0;
+    }
+    .b-filter-chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 
-    .summary-card { background: #e0f2fe; border-radius: 12px; padding: 12px; margin-top: 12px; }
-    .summary-title { font-size: 0.76rem; font-weight: 800; color: var(--primary-dark); margin-bottom: 6px; }
-    .summary-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; margin-bottom: 5px; }
-    .summary-row.total { border-top: 1px dashed #7dd3fc; padding-top: 7px; margin-top: 6px; font-weight: 800; color: var(--primary-dark); }
+    /* 帳單卡片項目 */
+    .bill-card-row {
+      background: #fff; border: 1px solid #e2e8f0; border-radius: 12px;
+      padding: 10px 12px; margin-bottom: 8px;
+    }
+    .bill-card-row.settled-item { background: #f8fafc; opacity: 0.85; }
+    .bill-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .bill-card-title { font-size: 0.84rem; font-weight: 800; color: var(--text-main); }
+    .bill-card-amt { font-size: 0.86rem; font-weight: 800; color: var(--primary); white-space: nowrap; }
+    .bill-card-meta {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 6px;
+    }
+    .b-tag {
+      font-size: 0.67rem; font-weight: 800; padding: 2px 7px; border-radius: 6px;
+    }
+    .b-tag-shared { background: #e0f2fe; color: #0369a1; }
+    .b-tag-li { background: #fef3c7; color: #b45309; }
+    .b-tag-lin { background: #f3e8ff; color: #6b21a8; }
+    .b-tag-local { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+    .b-status-btn {
+      font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 8px;
+      cursor: pointer; border: none; transition: all 0.15s;
+    }
+    .b-status-unsettled { background: #ffedd5; color: #c2410c; border: 1px solid #fdba74; }
+    .b-status-settled { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
+    .bill-del-icon { color: #cbd5e1; cursor: pointer; font-weight: 800; font-size: 0.85rem; margin-left: auto; padding: 0 4px; }
+    .bill-del-icon:hover { color: #ef4444; }
+
+    /* 結算總結卡片 */
+    .summary-card { background: #e0f2fe; border-radius: 14px; padding: 12px; margin-top: 12px; border: 1px solid #7dd3fc; }
+    .summary-card.spend-total { background: #f0fdf4; border-color: #86efac; }
+    .summary-title { font-size: 0.78rem; font-weight: 800; color: var(--primary-dark); margin-bottom: 6px; }
+    .summary-card.spend-total .summary-title { color: #166534; }
+    .summary-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; margin-bottom: 4px; }
+    .summary-row.total { border-top: 1px dashed #7dd3fc; padding-top: 6px; margin-top: 6px; font-weight: 800; color: var(--primary-dark); }
+    .summary-card.spend-total .summary-row.total { border-top-color: #86efac; color: #166534; }
+
     .rate-box {
-      background: rgba(255, 255, 255, 0.75);
+      background: rgba(255, 255, 255, 0.82);
       border-radius: 10px;
       padding: 8px 10px;
       margin-top: 8px;
       border: 1px solid #7dd3fc;
     }
     .rate-input-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--primary-dark);
-      margin-bottom: 6px;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.76rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 6px;
     }
     .rate-input {
-      width: 92px;
-      padding: 4px 8px;
-      border-radius: 8px;
-      border: 1.5px solid var(--primary);
-      font-size: 0.82rem;
-      font-weight: 800;
-      text-align: right;
-      color: var(--text-main);
-      background: #fff;
+      width: 92px; padding: 4px 8px; border-radius: 8px; border: 1.5px solid var(--primary);
+      font-size: 0.82rem; font-weight: 800; text-align: right; color: var(--text-main); background: #fff;
     }
     .merged-settle {
-      font-size: 0.86rem;
-      font-weight: 800;
-      color: #b91c1c;
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      border-radius: 8px;
-      padding: 6px 8px;
-      text-align: center;
+      font-size: 0.84rem; font-weight: 800; color: #b91c1c; background: #fef2f2;
+      border: 1px solid #fecaca; border-radius: 8px; padding: 6px 8px; text-align: center;
     }
-    .merged-settle.balanced {
-      color: #047857;
-      background: #ecfdf5;
-      border-color: #a7f3d0;
-    }
+    .merged-settle.balanced { color: #047857; background: #ecfdf5; border-color: #a7f3d0; }
 
     /* 底部天氣預報 */
     .weather-bottom-card {
-      background: rgba(255, 255, 255, 0.9);
-      border-radius: var(--radius);
-      padding: 14px 12px;
-      margin-top: 18px;
-      text-align: center;
-      border: 1.5px solid rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.9); border-radius: var(--radius); padding: 14px 12px;
+      margin-top: 18px; text-align: center; border: 1.5px solid rgba(255, 255, 255, 0.95);
       box-shadow: 0 6px 18px rgba(2, 132, 199, 0.06);
     }
     .weather-bottom-card.hide { display: none; }
-    .weather-header-title {
-      font-size: 0.84rem;
-      font-weight: 800;
-      color: var(--primary-dark);
-      margin-bottom: 10px;
-      letter-spacing: 0.5px;
-    }
+    .weather-header-title { font-size: 0.84rem; font-weight: 800; color: var(--primary-dark); margin-bottom: 10px; letter-spacing: 0.5px; }
     .weather-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; justify-content: center; }
     .weather-grid.single-col { grid-template-columns: 1fr; }
     .weather-grid.double-col { grid-template-columns: repeat(2, 1fr); }
@@ -616,9 +503,7 @@
       display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
       background: rgba(0,0,0,0.55); z-index: 999; justify-content: center; align-items: center; padding: 16px;
     }
-    .modal-content {
-      background: white; border-radius: 20px; padding: 18px; max-width: 380px; width: 100%;
-    }
+    .modal-content { background: white; border-radius: 20px; padding: 18px; max-width: 380px; width: 100%; }
     .modal-input { width: 100%; padding: 8px 10px; margin-bottom: 8px; border-radius: 8px; border: 1.5px solid #bae6fd; font-size: 0.8rem; }
 
     .tab-content { display: none; }
@@ -671,7 +556,6 @@
         <div class="day-chip" onclick="filterDay(8, this)">Day 8<br><small>2/3</small></div>
       </div>
 
-      <!-- 方案 A / B / C / D 切換器 -->
       <div class="plan-switch-wrapper" id="plan-switch-bar">
         <div class="plan-chip active" onclick="switchPlan('A', this)">方案 A (首選)</div>
         <div class="plan-chip" onclick="switchPlan('B', this)">方案 B</div>
@@ -679,11 +563,9 @@
         <div class="plan-chip" onclick="switchPlan('D', this)">方案 D</div>
       </div>
 
-      <div class="card" id="day-content">
-        <!-- JS 動態渲染行程內容、時間軸、建議出門時間與備忘錄 -->
-      </div>
+      <div class="card" id="day-content"></div>
 
-      <!-- 每日行程專屬：使用者自訂輸入（Google 試算表同步，純文字與網址） -->
+      <!-- 每日行程專屬：使用者自訂備忘錄 -->
       <div class="card">
         <div class="user-memo-title">
           <span>💬 當日自訂備忘錄（共用試算表）</span>
@@ -1021,18 +903,36 @@
       </div>
     </section>
 
-    <!-- 7. 花費紀錄 (Billing - Google 試算表同步 ＋ 匯率合併台幣總結算) -->
+    <!-- 7. 花費紀錄 (Billing - 共同/個別支出 ＋ 已分攤/未分攤 ＋ 私房不同步) -->
     <section id="tab-billing" class="tab-content">
       <div class="card">
-        <div class="card-badge">SPLIT BILL · 4:3 RATIO · GOOGLE SHEETS</div>
-        <h3 class="card-title">💰 雙家庭代墊記帳與自動結算 (李家4人 : 林家3人)</h3>
+        <div class="card-badge">EXPENSE TRACKER · 4:3 SPLIT & PRIVATE LEDGER</div>
+        <h3 class="card-title">💰 雙家庭記帳、分攤狀態與總花費統計</h3>
         
-        <div class="pay-switch">
-          <div class="pay-opt active" id="pay-opt-li" onclick="setPayee('li')">李家代墊 (4人)</div>
-          <div class="pay-opt" id="pay-opt-lin" onclick="setPayee('lin')">林家代墊 (3人)</div>
+        <!-- 第一步：選擇支出性質（共同分帳 vs. 各家個別支出） -->
+        <div style="font-size:0.72rem; font-weight:800; color:var(--text-sub); margin-bottom:4px;">1️⃣ 選擇支出分類：</div>
+        <div class="scope-switch">
+          <div class="scope-opt active-shared" id="scope-opt-shared" onclick="setBillScope('shared')">🤝 共同支出<br><small>(4:3 分帳)</small></div>
+          <div class="scope-opt" id="scope-opt-li" onclick="setBillScope('li_only')">👨‍👩‍👧‍👦 李家個別<br><small>(不分帳)</small></div>
+          <div class="scope-opt" id="scope-opt-lin" onclick="setBillScope('lin_only')">👨‍👩‍👧 林家個別<br><small>(不分帳)</small></div>
         </div>
 
-        <input type="text" id="bill-name" placeholder="項目（例：晚餐、車票、門票...）" style="width:100%; padding:9px; margin-bottom:8px; border-radius:10px; border:1.5px solid #bae6fd;">
+        <!-- 第二步（僅共同支出顯示）：選擇誰代墊 -->
+        <div id="payee-select-wrap">
+          <div style="font-size:0.72rem; font-weight:800; color:var(--text-sub); margin-bottom:4px;">2️⃣ 誰先代墊付款？</div>
+          <div class="pay-switch">
+            <div class="pay-opt active" id="pay-opt-li" onclick="setPayee('li')">李家代墊 (4人)</div>
+            <div class="pay-opt" id="pay-opt-lin" onclick="setPayee('lin')">林家代墊 (3人)</div>
+          </div>
+        </div>
+
+        <!-- 私房不同步選項（各家個別支出可勾選僅存本機） -->
+        <label class="private-sync-row" id="private-local-wrap" style="display:none;">
+          <input type="checkbox" id="bill-local-only" checked>
+          <span>🔒 僅存本機（不上傳至共用 Google 試算表，僅自己手機可見）</span>
+        </label>
+
+        <input type="text" id="bill-name" placeholder="項目名稱（例：晚餐、車票、藥妝、伴手禮...）" style="width:100%; padding:9px; margin-bottom:8px; border-radius:10px; border:1.5px solid #bae6fd;">
         
         <div class="amt-inputs">
           <div class="amt-box">
@@ -1045,30 +945,52 @@
           </div>
         </div>
 
-        <button class="btn-add-bill" id="btn-add-bill" onclick="addBill()">➕ 新增並同步至試算表</button>
+        <button class="btn-add-bill" id="btn-add-bill" onclick="addBill()">➕ 新增花費紀錄</button>
 
-        <div style="display:flex; justify-content:space-between; align-items:center; margin:10px 0 6px;">
-          <span style="font-weight:800; font-size:0.85rem; color:var(--primary-dark);">📝 已記錄款項清單：</span>
+        <!-- 帳單列表標題與篩選器 -->
+        <div style="display:flex; justify-content:space-between; align-items:center; margin:8px 0 6px;">
+          <span style="font-weight:800; font-size:0.85rem; color:var(--primary-dark);">📝 花費明細（點擊狀態可切換已/未分攤）：</span>
           <div style="display:flex; align-items:center; gap:5px;">
             <span class="cloud-pill" id="bill-sync-pill">📊 試算表同步</span>
             <button class="btn-refresh-sync" onclick="fetchCloudData(true)">🔄 同步</button>
           </div>
         </div>
+
+        <div class="bill-filter-bar">
+          <div class="b-filter-chip active" onclick="setBillFilter('all', this)">全部明細</div>
+          <div class="b-filter-chip" onclick="setBillFilter('unsettled', this)">🟠 未分攤</div>
+          <div class="b-filter-chip" onclick="setBillFilter('settled', this)">✅ 已分攤</div>
+          <div class="b-filter-chip" onclick="setBillFilter('private', this)">👤 個別支出</div>
+        </div>
+
         <div id="bill-list"></div>
 
+        <!-- 區塊 A：共同支出「未分攤」找補結算 -->
         <div class="summary-card">
-          <div class="summary-title">📊 費用總結與最終代墊找補 (李4 : 林3)</div>
-          <div class="summary-row"><span>李家代墊總額 (4/7):</span><span id="li-pay">NT$ 0 ｜ ¥0</span></div>
-          <div class="summary-row"><span>林家代墊總額 (3/7):</span><span id="lin-pay">NT$ 0 ｜ ¥0</span></div>
-          <div class="summary-row total"><span>分幣別應找補:</span><span id="settlement">無欠款</span></div>
+          <div class="summary-title">⚖️ 共同支出找補結算（僅計算「🟠 未分攤」項目）</div>
+          <div class="summary-row"><span>未分攤共同總額:</span><span id="unsettled-total">NT$ 0 ｜ ¥0</span></div>
+          <div class="summary-row"><span>李家代墊 (未分攤):</span><span id="li-pay">NT$ 0 ｜ ¥0</span></div>
+          <div class="summary-row"><span>林家代墊 (未分攤):</span><span id="lin-pay">NT$ 0 ｜ ¥0</span></div>
+          <div class="summary-row total"><span>分幣別仍需找補:</span><span id="settlement">無欠款</span></div>
           
-          <!-- 匯率合併換算成單一台幣總結算 -->
           <div class="rate-box">
             <div class="rate-input-row">
               <label for="jpy-rate-input">💱 結算匯率 (1 日圓 ＝ 台幣)</label>
               <input type="number" id="jpy-rate-input" class="rate-input" step="0.0001" min="0" value="0.215" oninput="onRateChange()">
             </div>
-            <div class="merged-settle balanced" id="merged-settlement">💱 合併為台幣一次找補：無欠款 / 款項平衡</div>
+            <div class="merged-settle balanced" id="merged-settlement">💱 合併為台幣一次找補：目前無未分攤欠款</div>
+          </div>
+        </div>
+
+        <!-- 區塊 B：各家整趟旅程總花費統計（共同應攤 ＋ 個別支出） -->
+        <div class="summary-card spend-total">
+          <div class="summary-title">🧾 整趟旅程總花費統計（共同應攤 ＋ 個別支出）</div>
+          <div class="summary-row"><span>共同支出總額 (含已/未分攤):</span><span id="all-shared-total">NT$ 0 ｜ ¥0</span></div>
+          <div class="summary-row"><span>👨‍👩‍👧‍👦 李家總花費 (4/7共同 + 李個別):</span><span id="li-grand-spend">NT$ 0 ｜ ¥0</span></div>
+          <div class="summary-row"><span>👨‍👩‍👧 林家總花費 (3/7共同 + 林個別):</span><span id="lin-grand-spend">NT$ 0 ｜ ¥0</span></div>
+          <div class="summary-row total">
+            <span>依匯率換算台幣總支出:</span>
+            <span id="grand-twd-summary">李家 NT$ 0 ｜ 林家 NT$ 0</span>
           </div>
         </div>
       </div>
@@ -1183,7 +1105,7 @@
     // ==========================================
     // 🔴 Google Apps Script Web App 串接設定
     // ==========================================
-    const GAS_WEB_APP_URL = "https://script.google.com/macros/library/d/1FAnhmASaqhvEE2eWI0RkRvvtUvaAmpf0PDjNoJIxTqRVj-n0Zy-IO1yp/1"; // 請貼上部署後的 /exec 網址
+    const GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbwKF3TDRr0Vb9GN50sANJmb70PSL2VsFZV-p3W93I84B8vTzCUl948A5zCVZRXBlz44GQ/exec"; // 請貼上部署後的 /exec 網址
     const SECRET_TOKEN = "tohoku2027_lilin";       // 需與 Apps Script 中的 SECRET_TOKEN 一致
 
     function isCloudConfigured() {
@@ -1814,12 +1736,7 @@
       const cat = document.getElementById('new-pack-cat').value;
       const name = document.getElementById('new-pack-name').value.trim();
       if (!name) return alert('請輸入行李項目名稱！');
-      packingItems.push({
-        id: 'custom_' + Date.now(),
-        cat: cat,
-        name: name,
-        checked: false
-      });
+      packingItems.push({ id: 'custom_' + Date.now(), cat, name, checked: false });
       localStorage.setItem('trip_packing_list_v1', JSON.stringify(packingItems));
       document.getElementById('new-pack-name').value = '';
       renderPackingList();
@@ -1839,26 +1756,73 @@
     }
 
     // ==========================================
-    // Google 試算表雙向同步模組（花費紀錄 ＋ 每日備忘錄 ＋ 匯率合併結算）
+    // 進階記帳模組（共同/個別支出 ＋ 已/未分攤 ＋ 本機私房不同步）
     // ==========================================
     function getDefaultBills() {
       return [
-        { id: 101, payee: 'lin', name: '1/27~29 APA上野京成 (3雙1單 林媽AGODA預付)', twd: 0, jpy: 0 },
-        { id: 102, payee: 'li',  name: '1/29~31 仙台東橫INN西口 (李媽官網訂尚未付款)', twd: 0, jpy: 0 },
-        { id: 103, payee: 'li',  name: '1/31 藏王高見屋 LUCENT (李媽官網兩家皆已付款)', twd: 0, jpy: 0 },
-        { id: 104, payee: 'lin', name: '2/1 藏王國際大飯店 (林媽AGODA/李媽官網皆付款)', twd: 0, jpy: 0 },
-        { id: 105, payee: 'lin', name: '2/2 仙台西口大和魯內 (林媽AGODA預定李媽未付)', twd: 0, jpy: 0 }
+        { id: 101, scope: 'shared', payee: 'lin', settled: false, name: '1/27~29 APA上野京成 (3雙1單 林媽AGODA預付)', twd: 0, jpy: 0 },
+        { id: 102, scope: 'shared', payee: 'li',  settled: false, name: '1/29~31 仙台東橫INN西口 (李媽官網訂尚未付款)', twd: 0, jpy: 0 },
+        { id: 103, scope: 'shared', payee: 'li',  settled: true,  name: '1/31 藏王高見屋 LUCENT (李媽官網兩家皆已付款)', twd: 0, jpy: 0 },
+        { id: 104, scope: 'shared', payee: 'lin', settled: true,  name: '2/1 藏王國際大飯店 (林媽AGODA/李媽官網皆付款)', twd: 0, jpy: 0 },
+        { id: 105, scope: 'shared', payee: 'lin', settled: false, name: '2/2 仙台西口大和魯內 (林媽AGODA預定李媽未付)', twd: 0, jpy: 0 }
       ];
     }
 
+    let activeBillScope = 'shared'; // 'shared' | 'li_only' | 'lin_only'
     let activePayee = 'li';
-    let bills = JSON.parse(localStorage.getItem('trip_bills_data_v5'));
-    if (!bills || bills.length === 0) {
-      bills = getDefaultBills();
-      localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
+    let currentBillFilter = 'all';
+
+    // 雲端共用帳單（含離線快取）
+    let sharedCloudBills = JSON.parse(localStorage.getItem('trip_bills_data_v6'));
+    if (!sharedCloudBills || sharedCloudBills.length === 0) {
+      sharedCloudBills = getDefaultBills();
+      localStorage.setItem('trip_bills_data_v6', JSON.stringify(sharedCloudBills));
     }
 
+    // 本機私房帳單（永遠不同步至 Google 試算表）
+    let privateLocalBills = JSON.parse(localStorage.getItem('trip_private_bills_v6')) || [];
+
     let userMemos = JSON.parse(localStorage.getItem('trip_user_memos_v5')) || [];
+
+    function setBillScope(scope) {
+      activeBillScope = scope;
+      document.getElementById('scope-opt-shared').className = 'scope-opt' + (scope === 'shared' ? ' active-shared' : '');
+      document.getElementById('scope-opt-li').className = 'scope-opt' + (scope === 'li_only' ? ' active-li' : '');
+      document.getElementById('scope-opt-lin').className = 'scope-opt' + (scope === 'lin_only' ? ' active-lin' : '');
+
+      const payeeWrap = document.getElementById('payee-select-wrap');
+      const localWrap = document.getElementById('private-local-wrap');
+      const localCheck = document.getElementById('bill-local-only');
+
+      if (scope === 'shared') {
+        payeeWrap.style.display = 'block';
+        localWrap.style.display = 'none';
+        localCheck.checked = false;
+      } else {
+        payeeWrap.style.display = 'none';
+        localWrap.style.display = 'flex';
+        localCheck.checked = true; // 個別支出預設勾選「僅存本機不同步」
+      }
+    }
+
+    function setPayee(payee) {
+      activePayee = payee;
+      document.getElementById('pay-opt-li').classList.toggle('active', payee === 'li');
+      document.getElementById('pay-opt-lin').classList.toggle('active', payee === 'lin');
+    }
+
+    function setBillFilter(filterType, chip) {
+      currentBillFilter = filterType;
+      document.querySelectorAll('.b-filter-chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      renderBills();
+    }
+
+    function onRateChange() {
+      const rateVal = document.getElementById('jpy-rate-input').value;
+      localStorage.setItem('trip_jpy_exchange_rate', rateVal);
+      renderBills();
+    }
 
     async function fetchCloudData(showToast = false) {
       if (!isCloudConfigured()) {
@@ -1875,18 +1839,22 @@
         if (Array.isArray(data.bills) && data.bills.length === 0) {
           const defaults = getDefaultBills();
           for (const item of defaults) {
-            await postCloudAction("bills", "add", item);
+            await postCloudAction("bills", "add", { data: item });
           }
-          bills = defaults;
+          sharedCloudBills = defaults;
         } else if (Array.isArray(data.bills)) {
-          bills = data.bills;
+          sharedCloudBills = data.bills.map(b => ({
+            ...b,
+            scope: b.scope || 'shared',
+            settled: Boolean(b.settled)
+          }));
         }
 
         if (Array.isArray(data.memos)) {
           userMemos = data.memos;
         }
 
-        localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
+        localStorage.setItem('trip_bills_data_v6', JSON.stringify(sharedCloudBills));
         localStorage.setItem('trip_user_memos_v5', JSON.stringify(userMemos));
         renderBills();
         renderUserMemos();
@@ -1915,6 +1883,239 @@
       return result;
     }
 
+    async function addBill() {
+      const name = document.getElementById('bill-name').value.trim() || '未命名花費';
+      const twd = parseFloat(document.getElementById('bill-twd').value) || 0;
+      const jpy = parseFloat(document.getElementById('bill-jpy').value) || 0;
+      if (twd === 0 && jpy === 0) return alert('請輸入花費金額！');
+
+      const isLocalOnly = activeBillScope !== 'shared' && document.getElementById('bill-local-only').checked;
+      const payeeVal = activeBillScope === 'shared'
+        ? activePayee
+        : (activeBillScope === 'li_only' ? 'li' : 'lin');
+
+      const newBill = {
+        id: Date.now(),
+        scope: activeBillScope,
+        payee: payeeVal,
+        settled: activeBillScope !== 'shared', // 個別支出無需分帳，預設視為已結清
+        localOnly: isLocalOnly,
+        name,
+        twd,
+        jpy
+      };
+
+      const btn = document.getElementById('btn-add-bill');
+      btn.disabled = true;
+      btn.textContent = isLocalOnly ? '⏳ 儲存至本機中...' : '⏳ 寫入試算表中...';
+
+      try {
+        if (isLocalOnly) {
+          privateLocalBills.push(newBill);
+          localStorage.setItem('trip_private_bills_v6', JSON.stringify(privateLocalBills));
+        } else {
+          if (isCloudConfigured()) {
+            await postCloudAction("bills", "add", { data: newBill });
+          }
+          sharedCloudBills.push(newBill);
+          localStorage.setItem('trip_bills_data_v6', JSON.stringify(sharedCloudBills));
+        }
+
+        renderBills();
+        document.getElementById('bill-name').value = '';
+        document.getElementById('bill-twd').value = '0';
+        document.getElementById('bill-jpy').value = '0';
+      } catch (err) {
+        alert('寫入試算表失敗：' + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '➕ 新增花費紀錄';
+      }
+    }
+
+    async function toggleBillSettled(id) {
+      const idx = sharedCloudBills.findIndex(b => Number(b.id) === Number(id));
+      if (idx === -1) return;
+      const nextState = !sharedCloudBills[idx].settled;
+      sharedCloudBills[idx].settled = nextState;
+      localStorage.setItem('trip_bills_data_v6', JSON.stringify(sharedCloudBills));
+      renderBills();
+
+      if (isCloudConfigured()) {
+        try {
+          await postCloudAction("bills", "toggle_settled", { id: id, settled: nextState });
+        } catch (err) {
+          alert('雲端更新分攤狀態失敗：' + err.message);
+        }
+      }
+    }
+
+    async function deleteBill(id, isLocalOnly) {
+      const msg = isLocalOnly
+        ? '確定要刪除這筆「本機私房」花費紀錄嗎？'
+        : '確定要刪除這筆花費紀錄嗎？（Google 試算表內也會同步移除）';
+      if (!confirm(msg)) return;
+
+      try {
+        if (isLocalOnly) {
+          privateLocalBills = privateLocalBills.filter(b => Number(b.id) !== Number(id));
+          localStorage.setItem('trip_private_bills_v6', JSON.stringify(privateLocalBills));
+        } else {
+          if (isCloudConfigured()) {
+            await postCloudAction("bills", "delete", { id: id });
+          }
+          sharedCloudBills = sharedCloudBills.filter(b => Number(b.id) !== Number(id));
+          localStorage.setItem('trip_bills_data_v6', JSON.stringify(sharedCloudBills));
+        }
+        renderBills();
+      } catch (err) {
+        alert('刪除花費失敗：' + err.message);
+      }
+    }
+
+    function renderBills() {
+      const list = document.getElementById('bill-list');
+      if (!list) return;
+      list.innerHTML = '';
+
+      // 合併雲端帳單與本機私房帳單，依時間排序
+      const allBills = [...sharedCloudBills, ...privateLocalBills].sort((a, b) => Number(a.id) - Number(b.id));
+
+      // 統計變數
+      let unsettledLiTwd = 0, unsettledLiJpy = 0;
+      let unsettledLinTwd = 0, unsettledLinJpy = 0;
+      let allSharedTwd = 0, allSharedJpy = 0;
+      let privateLiTwd = 0, privateLiJpy = 0;
+      let privateLinTwd = 0, privateLinJpy = 0;
+
+      allBills.forEach(b => {
+        const scope = b.scope || 'shared';
+        const bTwd = Number(b.twd) || 0;
+        const bJpy = Number(b.jpy) || 0;
+
+        if (scope === 'shared') {
+          allSharedTwd += bTwd;
+          allSharedJpy += bJpy;
+          if (!b.settled) {
+            if (b.payee === 'li') { unsettledLiTwd += bTwd; unsettledLiJpy += bJpy; }
+            else { unsettledLinTwd += bTwd; unsettledLinJpy += bJpy; }
+          }
+        } else if (scope === 'li_only') {
+          privateLiTwd += bTwd;
+          privateLiJpy += bJpy;
+        } else if (scope === 'lin_only') {
+          privateLinTwd += bTwd;
+          privateLinJpy += bJpy;
+        }
+
+        // 套用篩選條件
+        if (currentBillFilter === 'unsettled' && (scope !== 'shared' || b.settled)) return;
+        if (currentBillFilter === 'settled' && (scope !== 'shared' || !b.settled)) return;
+        if (currentBillFilter === 'private' && scope === 'shared') return;
+
+        let scopeBadge = '';
+        let statusControl = '';
+
+        if (scope === 'shared') {
+          scopeBadge = `<span class="b-tag b-tag-shared">🤝 共同 · ${b.payee === 'li' ? '李家代墊' : '林家代墊'}</span>`;
+          statusControl = b.settled
+            ? `<button class="b-status-btn b-status-settled" onclick="toggleBillSettled(${b.id})">✅ 已分攤結清</button>`
+            : `<button class="b-status-btn b-status-unsettled" onclick="toggleBillSettled(${b.id})">🟠 未分攤 (點此標示結清)</button>`;
+        } else if (scope === 'li_only') {
+          scopeBadge = `<span class="b-tag b-tag-li">👨‍👩‍👧‍👦 李家個別 (不分帳)</span>`;
+          statusControl = b.localOnly ? `<span class="b-tag b-tag-local">🔒 僅存本機</span>` : `<span class="b-tag b-tag-local">☁️ 已同步</span>`;
+        } else {
+          scopeBadge = `<span class="b-tag b-tag-lin">👨‍👩‍👧 林家個別 (不分帳)</span>`;
+          statusControl = b.localOnly ? `<span class="b-tag b-tag-local">🔒 僅存本機</span>` : `<span class="b-tag b-tag-local">☁️ 已同步</span>`;
+        }
+
+        const amtStr = `${bTwd > 0 ? 'NT$' + bTwd.toLocaleString() : ''} ${bJpy > 0 ? '¥' + bJpy.toLocaleString() : (bTwd === 0 ? '待輸入金額' : '')}`;
+
+        list.innerHTML += `
+          <div class="bill-card-row ${scope === 'shared' && b.settled ? 'settled-item' : ''}">
+            <div class="bill-card-top">
+              <div class="bill-card-title">${b.name}</div>
+              <div class="bill-card-amt">${amtStr}</div>
+            </div>
+            <div class="bill-card-meta">
+              ${scopeBadge}
+              ${statusControl}
+              <span class="bill-del-icon" onclick="deleteBill(${b.id}, ${Boolean(b.localOnly)})" title="刪除">✕</span>
+            </div>
+          </div>
+        `;
+      });
+
+      if (list.innerHTML === '') {
+        list.innerHTML = `<div style="font-size:0.76rem; color:#94a3b8; text-align:center; padding:12px;">此分類目前沒有花費紀錄</div>`;
+      }
+
+      // ==========================================
+      // 區塊 A：僅計算「未分攤」共同支出的 4:3 找補
+      // ==========================================
+      const unsettledTotalTwd = unsettledLiTwd + unsettledLinTwd;
+      const unsettledTotalJpy = unsettledLiJpy + unsettledLinJpy;
+      document.getElementById('unsettled-total').innerText = `NT$ ${unsettledTotalTwd.toLocaleString()} ｜ ¥ ${unsettledTotalJpy.toLocaleString()}`;
+      document.getElementById('li-pay').innerText = `NT$ ${unsettledLiTwd.toLocaleString()} ｜ ¥ ${unsettledLiJpy.toLocaleString()}`;
+      document.getElementById('lin-pay').innerText = `NT$ ${unsettledLinTwd.toLocaleString()} ｜ ¥ ${unsettledLinJpy.toLocaleString()}`;
+
+      const liUnsettledShareTwd = (unsettledTotalTwd / 7) * 4;
+      const liUnsettledShareJpy = (unsettledTotalJpy / 7) * 4;
+      const liBalanceTwd = unsettledLiTwd - liUnsettledShareTwd;
+      const liBalanceJpy = unsettledLiJpy - liUnsettledShareJpy;
+
+      let parts = [];
+      if (Math.abs(liBalanceTwd) >= 0.5) {
+        parts.push(liBalanceTwd > 0
+          ? `林家給李家 NT$ ${Math.round(liBalanceTwd).toLocaleString()}`
+          : `李家給林家 NT$ ${Math.round(Math.abs(liBalanceTwd)).toLocaleString()}`);
+      }
+      if (Math.abs(liBalanceJpy) >= 0.5) {
+        parts.push(liBalanceJpy > 0
+          ? `林家給李家 ¥ ${Math.round(liBalanceJpy).toLocaleString()}`
+          : `李家給林家 ¥ ${Math.round(Math.abs(liBalanceJpy)).toLocaleString()}`);
+      }
+      document.getElementById('settlement').innerText = parts.length > 0 ? parts.join(' ； ') : '無欠款 / 已全數分攤';
+
+      const rateEl = document.getElementById('jpy-rate-input');
+      const rate = rateEl ? (parseFloat(rateEl.value) || 0) : 0.215;
+      const mergedLiBalanceTwd = liBalanceTwd + (liBalanceJpy * rate);
+      const mergedBox = document.getElementById('merged-settlement');
+
+      if (mergedBox) {
+        if (Math.round(mergedLiBalanceTwd) > 0) {
+          mergedBox.className = 'merged-settle';
+          mergedBox.innerText = `💱 合併台幣一次找補：林家給李家 NT$ ${Math.round(mergedLiBalanceTwd).toLocaleString()}`;
+        } else if (Math.round(mergedLiBalanceTwd) < 0) {
+          mergedBox.className = 'merged-settle';
+          mergedBox.innerText = `💱 合併台幣一次找補：李家給林家 NT$ ${Math.round(Math.abs(mergedLiBalanceTwd)).toLocaleString()}`;
+        } else {
+          mergedBox.className = 'merged-settle balanced';
+          mergedBox.innerText = '💱 合併為台幣一次找補：目前無未分攤欠款';
+        }
+      }
+
+      // ==========================================
+      // 區塊 B：整趟旅程總花費統計（全部共同應攤 ＋ 各自個別支出）
+      // ==========================================
+      document.getElementById('all-shared-total').innerText = `NT$ ${allSharedTwd.toLocaleString()} ｜ ¥ ${allSharedJpy.toLocaleString()}`;
+
+      const liTotalTwd = Math.round((allSharedTwd * 4 / 7) + privateLiTwd);
+      const liTotalJpy = Math.round((allSharedJpy * 4 / 7) + privateLiJpy);
+      const linTotalTwd = Math.round((allSharedTwd * 3 / 7) + privateLinTwd);
+      const linTotalJpy = Math.round((allSharedJpy * 3 / 7) + privateLinJpy);
+
+      document.getElementById('li-grand-spend').innerText = `NT$ ${liTotalTwd.toLocaleString()} ｜ ¥ ${liTotalJpy.toLocaleString()}`;
+      document.getElementById('lin-grand-spend').innerText = `NT$ ${linTotalTwd.toLocaleString()} ｜ ¥ ${linTotalJpy.toLocaleString()}`;
+
+      const liGrandMergedTwd = Math.round(liTotalTwd + liTotalJpy * rate);
+      const linGrandMergedTwd = Math.round(linTotalTwd + linTotalJpy * rate);
+      document.getElementById('grand-twd-summary').innerText = `李家 NT$ ${liGrandMergedTwd.toLocaleString()} ｜ 林家 NT$ ${linGrandMergedTwd.toLocaleString()}`;
+    }
+
+    // ==========================================
+    // 每日備忘錄同步模組
+    // ==========================================
     async function addUserMemo() {
       const author = document.getElementById('memo-user-name').value.trim() || '旅伴';
       const text = document.getElementById('memo-user-text').value.trim();
@@ -1929,14 +2130,7 @@
       btn.disabled = true;
       btn.textContent = '⏳ 寫入試算表中...';
 
-      const newMemo = {
-        id: Date.now(),
-        day: currentDay,
-        author: author,
-        text: text,
-        url: url,
-        image: imgUrl
-      };
+      const newMemo = { id: Date.now(), day: currentDay, author, text, url, image: imgUrl };
 
       try {
         if (isCloudConfigured()) {
@@ -1993,135 +2187,6 @@
           </div>
         `;
       });
-    }
-
-    function setPayee(payee) {
-      activePayee = payee;
-      document.getElementById('pay-opt-li').classList.toggle('active', payee === 'li');
-      document.getElementById('pay-opt-lin').classList.toggle('active', payee === 'lin');
-    }
-
-    function onRateChange() {
-      const rateVal = document.getElementById('jpy-rate-input').value;
-      localStorage.setItem('trip_jpy_exchange_rate', rateVal);
-      renderBills();
-    }
-
-    async function addBill() {
-      const name = document.getElementById('bill-name').value.trim() || '未命名花費';
-      const twd = parseFloat(document.getElementById('bill-twd').value) || 0;
-      const jpy = parseFloat(document.getElementById('bill-jpy').value) || 0;
-      if (twd === 0 && jpy === 0) return alert('請輸入花費金額！');
-
-      const btn = document.getElementById('btn-add-bill');
-      btn.disabled = true;
-      btn.textContent = '⏳ 寫入試算表中...';
-
-      const newBill = { id: Date.now(), payee: activePayee, name, twd, jpy };
-
-      try {
-        if (isCloudConfigured()) {
-          await postCloudAction("bills", "add", { data: newBill });
-        }
-        bills.push(newBill);
-        localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
-        renderBills();
-
-        document.getElementById('bill-name').value = '';
-        document.getElementById('bill-twd').value = '0';
-        document.getElementById('bill-jpy').value = '0';
-      } catch (err) {
-        alert('寫入試算表失敗：' + err.message);
-      } finally {
-        btn.disabled = false;
-        btn.textContent = '➕ 新增並同步至試算表';
-      }
-    }
-
-    async function deleteBill(id) {
-      if (!confirm('確定要刪除這筆花費紀錄嗎？（Google 試算表內也會同步移除）')) return;
-      try {
-        if (isCloudConfigured()) {
-          await postCloudAction("bills", "delete", { id: id });
-        }
-        bills = bills.filter(b => b.id !== id);
-        localStorage.setItem('trip_bills_data_v5', JSON.stringify(bills));
-        renderBills();
-      } catch (err) {
-        alert('刪除花費失敗：' + err.message);
-      }
-    }
-
-    function renderBills() {
-      const list = document.getElementById('bill-list');
-      if (!list) return;
-      list.innerHTML = '';
-      let totalLiTwd = 0, totalLiJpy = 0, totalLinTwd = 0, totalLinJpy = 0;
-
-      bills.forEach(b => {
-        const isLi = b.payee === 'li';
-        const bTwd = Number(b.twd) || 0;
-        const bJpy = Number(b.jpy) || 0;
-        if (isLi) { totalLiTwd += bTwd; totalLiJpy += bJpy; }
-        else { totalLinTwd += bTwd; totalLinJpy += bJpy; }
-
-        list.innerHTML += `
-          <div class="bill-item">
-            <div>
-              <div class="desc">${b.name}</div>
-              <div style="font-size:0.7rem; color:#64748b;">代墊方：${isLi ? '李家代墊' : '林家代墊'}</div>
-            </div>
-            <div style="text-align:right;">
-              <span class="amt">${bTwd > 0 ? 'NT$' + bTwd.toLocaleString() : ''} ${bJpy > 0 ? '¥' + bJpy.toLocaleString() : (bTwd === 0 ? '待輸入金額' : '')}</span>
-              <span class="del" onclick="deleteBill(${b.id})">✕</span>
-            </div>
-          </div>
-        `;
-      });
-
-      document.getElementById('li-pay').innerText = `NT$ ${totalLiTwd.toLocaleString()} ｜ ¥ ${totalLiJpy.toLocaleString()}`;
-      document.getElementById('lin-pay').innerText = `NT$ ${totalLinTwd.toLocaleString()} ｜ ¥ ${totalLinJpy.toLocaleString()}`;
-
-      // 4:3 分帳計算（李家 4 人、林家 3 人，共 7 人）
-      const grandTotalTwd = totalLiTwd + totalLinTwd;
-      const grandTotalJpy = totalLiJpy + totalLinJpy;
-      const liShareTwd = (grandTotalTwd / 7) * 4;
-      const liShareJpy = (grandTotalJpy / 7) * 4;
-      const liBalanceTwd = totalLiTwd - liShareTwd; // 正數代表李家多付，林家需找補李家
-      const liBalanceJpy = totalLiJpy - liShareJpy;
-
-      // 1. 分幣別明細顯示
-      let parts = [];
-      if (Math.abs(liBalanceTwd) >= 0.5) {
-        parts.push(liBalanceTwd > 0
-          ? `林家給李家 NT$ ${Math.round(liBalanceTwd).toLocaleString()}`
-          : `李家給林家 NT$ ${Math.round(Math.abs(liBalanceTwd)).toLocaleString()}`);
-      }
-      if (Math.abs(liBalanceJpy) >= 0.5) {
-        parts.push(liBalanceJpy > 0
-          ? `林家給李家 ¥ ${Math.round(liBalanceJpy).toLocaleString()}`
-          : `李家給林家 ¥ ${Math.round(Math.abs(liBalanceJpy)).toLocaleString()}`);
-      }
-      document.getElementById('settlement').innerText = parts.length > 0 ? parts.join(' ； ') : '無欠款 / 款項平衡';
-
-      // 2. 合併匯率換算為單一台幣一次找補
-      const rateEl = document.getElementById('jpy-rate-input');
-      const rate = rateEl ? (parseFloat(rateEl.value) || 0) : 0.215;
-      const mergedLiBalanceTwd = liBalanceTwd + (liBalanceJpy * rate);
-      const mergedBox = document.getElementById('merged-settlement');
-
-      if (mergedBox) {
-        if (Math.round(mergedLiBalanceTwd) > 0) {
-          mergedBox.className = 'merged-settle';
-          mergedBox.innerText = `💱 合併台幣一次找補：林家給李家 NT$ ${Math.round(mergedLiBalanceTwd).toLocaleString()}`;
-        } else if (Math.round(mergedLiBalanceTwd) < 0) {
-          mergedBox.className = 'merged-settle';
-          mergedBox.innerText = `💱 合併台幣一次找補：李家給林家 NT$ ${Math.round(Math.abs(mergedLiBalanceTwd)).toLocaleString()}`;
-        } else {
-          mergedBox.className = 'merged-settle balanced';
-          mergedBox.innerText = '💱 合併為台幣一次找補：無欠款 / 款項平衡';
-        }
-      }
     }
 
     // 天氣動態顯示邏輯
